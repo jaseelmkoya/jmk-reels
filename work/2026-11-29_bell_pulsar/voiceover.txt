@@ -1,0 +1,43 @@
+JOCELYN BELL · PULSAR STORY — VOICE-OVER SCRIPT (~91 s + 4 s end-card)
+
+[0:00 – 0:02]  (Hook — headline BEEP... EVERY 1.3 s)
+"ആകാശത്ത് നിന്ന് ഓരോ ഒന്നേ ദശാംശം മൂന്ന് സെക്കൻഡിലും ഒരു signal! Aliens ആണോ?"
+
+[0:02 – 0:09]
+"ഇത് aliens അല്ല — ഒരു PhD student കണ്ടെത്തിയ ആകാശത്തെ ഏറ്റവും കൃത്യമായ clock ആണ്!"
+
+[0:09 – 0:16]
+"1967, Cambridge. 24 വയസ്സുള്ള PhD student ജോസ്‌ലിൻ ബെൽ ദിവസവും radio telescope-ന്റെ chart paper പരിശോധിച്ചു."
+
+[0:16 – 0:23]
+"മീറ്ററുകൾ നീളമുള്ള paper-ൽ ഒരു ചെറിയ 'scruff' — മറ്റാരും ശ്രദ്ധിക്കാത്ത ഒരു അടയാളം — അവർ കണ്ടു."
+
+[0:23 – 0:31]
+"Zoom ചെയ്തപ്പോൾ: pulses, കൃത്യം 1.337 സെക്കൻഡ് ഇടവിട്ട്! തമാശയ്ക്ക് പേരിട്ടു: LGM-1 — Little Green Men!"
+
+[0:31 – 0:39]
+"ശരിക്കും ഇത് എന്താണ്? ഒരു വലിയ star-ന്റെ core തകർന്ന് ഏകദേശം 20 km മാത്രമുള്ള neutron star ആകുന്നു."
+
+[0:39 – 0:47]
+"External torque ഇല്ല → angular momentum L = Iω മാറില്ല. Radius കുറഞ്ഞ് I കുറയുമ്പോൾ ω കൂടും!"
+
+[0:47 – 0:54]
+"കറങ്ങുന്ന കസേരയിൽ കൈ മടക്കുമ്പോൾ വേഗം കൂടുന്ന അതേ physics — പക്ഷേ ഒരു star-ന്!"
+
+[0:54 – 1:02]
+"അതിൽ നിന്നുള്ള radio beam ഒരു lighthouse പോലെ കറങ്ങുന്നു. Earth-ന് നേരെ വരുമ്പോൾ ഒരു pulse!"
+
+[1:02 – 1:09]
+"ഇതാണ് pulsar. 1974-ൽ ഈ കണ്ടുപിടിത്തത്തിന് Physics Nobel — പക്ഷേ കിട്ടിയത് supervisor ആന്റണി ഹ്യൂയിഷിന്."
+
+[1:09 – 1:12]
+"ജോസ്‌ലിൻ പരാതിപ്പെട്ടില്ല. പഠനവും research-ഉം തുടർന്നു."
+
+[1:12 – 1:20]
+"2018-ൽ 3 million dollar Breakthrough Prize അവർക്ക്. ആ മുഴുവൻ തുകയും physics പഠിക്കുന്ന students-ന് നൽകി!"
+
+[1:20 – 1:30]  (QUIZ — PYQ · Plus One Improvement (Say) 2016)
+"Quiz time! Plus One Improvement exam, twenty sixteen-ൽ വന്ന ചോദ്യം: Classical dancer കറങ്ങുമ്പോൾ കൈകൾ ശരീരത്തോട് അടുപ്പിച്ചാൽ angular speed കൂടുമോ കുറയുമോ? ഉത്തരം comment ചെയ്യൂ. ജോസ്‌ലിന്റെ കഥയിൽ നിങ്ങളെ inspire ചെയ്തത് എന്താണ്? Follow ചെയ്യൂ!"
+
+ഉത്തരം: A) കൂടും — moment of inertia കുറയുന്നു, external torque ഇല്ല, L = Iω constant → ω കൂടും.
+(Voice text-ൽ: 1.337 = ഒന്നേ ദശാംശം മൂന്ന് മൂന്ന് ഏഴ്, 1967 = ആയിരത്തി തൊള്ളായിരത്തി അറുപത്തി ഏഴ്, 20 km = ഇരുപത് കിലോമീറ്റർ, 3 million = മൂന്ന് മില്യൺ.)

@@ -6,3 +6,4 @@
 - 2026-11-26 Thu · Mistakes · Laws of Motion: action-reaction, first law, mass vs weight, impulse unit (Plus One Ch4)
 - 2026-11-27 Fri · Real life · Pressure cooker — boiling point vs pressure, Munnar ≈95 °C (Plus One Ch10 Thermal Properties; Christmas 2024 Q9)
 - 2026-11-28 Sat · Space fact · Sun is 8 min old — light travel time, light year = distance (Plus One Ch1 Units and Measurements)
+- 2026-11-29 Sun · This-or-that · Christmas exam: Derivation vs Numerical — which is easier? (Plus One & Plus Two, study tips in story)

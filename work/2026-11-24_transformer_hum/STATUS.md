@@ -20,3 +20,4 @@ News check (last 72 h) — nothing important + physics-linked:
 - Physics news: nothing major found (https://phys.org/physics-news/)
 - India viral/tech: nothing physics-linked.
 Tracker: row 41 note updated, views refreshed (rows 27, 35, 39). Drafts still waiting for JMK's ok.
+- 30 Nov: Uplika drafts DELETED (JMK: he uploads the _ig/_yt files himself; files sent to him in chat 30 Nov).

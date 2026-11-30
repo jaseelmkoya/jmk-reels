@@ -12,3 +12,4 @@
 - Quiz: PYQ CHECK done (plus-one-physics-pyq, Ch6) → "Imp 2016 [3]: a) A classical dancers bring their hands closer to their body…" → pill "PYQ · Plus One Improvement (Say) 2016", answer A) കൂടും. Plus comment question.
 - No voice. 90.8 s + 4 s end-card (story reel). Files: story_bell_ig/_yt/_final.mp4, story_bell_pulsar.py (also tools/topics/), caption_ig.txt, caption_yt.txt, youtube.txt, voiceover.txt. No cover.
 - DRAFTS — waiting for JMK's ok (29 Nov 7:48 AM IST): IG post_dda249053cdf1894 (med_58d0303f2b916c8e), YT post_4c27f43af87d6f1e (med_b2f38f76fcb9b40e). No AI labels. Uplika media expires 1 Dec 02:18 UTC — re-upload from this folder if scheduled later.
+- 30 Nov: Uplika drafts DELETED (JMK: he uploads the _ig/_yt files himself; files sent to him in chat 30 Nov).

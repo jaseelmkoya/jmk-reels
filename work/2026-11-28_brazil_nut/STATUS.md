@@ -11,3 +11,4 @@
 - Quiz: none (off-syllabus) → comment question "Mixture, cornflakes, chips packet… നിങ്ങൾ ഇത് എവിടെ കണ്ടിട്ടുണ്ട്?" + home experiment (rice + small ball in a jar).
 - No voice. ~73 s + 4 s end-card. Files: brazil_nut_ig.mp4 / _yt.mp4 / _final.mp4, brazil_nut.py (also tools/topics/), caption_ig.txt, caption_yt.txt, youtube.txt, voiceover.txt. No cover.
 - DRAFTS — waiting for JMK's ok (28 Nov 7:45 AM IST): IG post_9daf39c1bf5aac0e (med_30eb82401ab10633), YT post_0cf410968f68f150 (med_e98a5bc4f864307b). No AI labels. Uplika media expires 30 Nov 02:14 UTC — if scheduled later, re-upload from this folder.
+- 30 Nov: Uplika drafts DELETED (JMK: he uploads the _ig/_yt files himself; files sent to him in chat 30 Nov).

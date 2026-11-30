@@ -10,3 +10,4 @@
 - PYQ CHECK: searched plus-one-physics-pyq for centripetal / circular motion → used "Model 2026 [1]: The centripetal force required for an artificial satellite to revolve around the … → Gravitational force" = PYQ · Plus One Model Exam 2026.
 - No voice. ~79 s + 4 s end-card. Files: tea_leaf_ig.mp4 / _yt.mp4 / _final.mp4, tea_leaf.py (also tools/topics/), caption_ig.txt, caption_yt.txt, youtube.txt, voiceover.txt. No cover.
 - DRAFTS — waiting for JMK's ok (30 Nov 7:46 AM IST): IG post_f4cf526565da69a4 (med_6b605af45a56900e), YT post_7fd80f2dbb785266 (med_f63ab24f8b3eba44). No AI labels. Uplika media expires 2 Dec 02:15 UTC — if scheduled later, re-upload from this folder.
+- 30 Nov: Uplika drafts DELETED (JMK: he uploads the _ig/_yt files himself; files sent to him in chat 30 Nov).

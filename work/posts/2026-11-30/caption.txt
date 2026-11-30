@@ -1,8 +1,8 @@
-Water-ൽ ഉള്ള closed surface-ലെ ആകെ electric flux എത്ര? ⚡
+എല്ലാം water-ൽ ആണ് — closed surface-ലൂടെ ആകെ electric flux എത്ര? ⚡
 
 Gauss's law — Plus Two Christmas exam-ൽ 7-ൽ 5 തവണ വന്ന topic!
 ഈ ചോദ്യം: PYQ · Plus Two Christmas Exam 2025 · Q4 (1 mark)
-Charges: −q, +2q, −3q, +5q · water (εᵣ = 80). A, B, C or D?
+Surface-നുള്ളിൽ −q, +2q, −3q, +5q; charges-ഉം surface-ഉം മുഴുവനും water-ൽ (εᵣ = 80). A, B, C or D?
 
 Comment ചെയ്യൂ 👇 ഉത്തരം നാളെ രാവിലെ story-യിൽ
 Christmas exam-ന് പഠിക്കുന്ന friends-ന് share ചെയ്യൂ 📤

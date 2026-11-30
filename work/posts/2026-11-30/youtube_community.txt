@@ -1,5 +1,5 @@
-Water-ൽ ഉള്ള closed surface-ലെ ആകെ electric flux എത്ര? ⚡
+എല്ലാം water-ൽ ആണ് — closed surface-ലൂടെ ആകെ electric flux എത്ര? ⚡
 PYQ · Plus Two Christmas Exam 2025 · Q4 (1 mark)
-Charges −q, +2q, −3q, +5q · εᵣ = 80 → A) 3q/ε₀  B) 11q/80ε₀  C) 3q/80ε₀  D) 240q/ε₀
+Surface-നുള്ളിൽ −q, +2q, −3q, +5q · എല്ലാം water-ൽ (εᵣ = 80) → A) 3q/ε₀  B) 11q/80ε₀  C) 3q/80ε₀  D) 240q/ε₀
 Comment ചെയ്യൂ 👇
 Subscribe ചെയ്യൂ 🔔

@@ -44,9 +44,13 @@ def art(w=760):
     ch=[(250,150,'−q','#4fd1ff'),(470,95,'+2q','#ff6b9d'),(330,265,'−3q','#4fd1ff'),(590,225,'+5q','#ff6b9d')]
     s=''.join(f'<circle cx="{x}" cy="{y}" r="16" fill="{c}"/><text x="{x+26}" y="{y+14}" font-family="Comic" font-size="46" fill="{c}">{t}</text>' for x,y,t,c in ch)
     return f"""<svg width="{w}" height="{int(w*385/860)}" viewBox="0 0 860 385" style="align-self:center;flex:none;margin-top:10px">
-<path d="M150 180 C150 60 330 30 470 40 C640 50 760 110 740 200 C720 300 560 330 400 325 C240 320 150 290 150 180 Z" fill="rgba(79,209,255,.12)" stroke="#ffd166" stroke-width="6" stroke-dasharray="18 10"/>
+<rect x="10" y="5" width="840" height="375" rx="36" fill="rgba(79,209,255,.16)" stroke="#4fd1ff" stroke-width="3"/>
+<text x="40" y="52" font-family="Comic" font-size="34" fill="#4fd1ff">water (εᵣ = 80)</text>
+<g transform="translate(64,52) scale(0.85)">
+<path d="M150 180 C150 60 330 30 470 40 C640 50 760 110 740 200 C720 300 560 330 400 325 C240 320 150 290 150 180 Z" fill="none" stroke="#ffd166" stroke-width="7" stroke-dasharray="18 10"/>
 {s}
-<text x="445" y="378" text-anchor="middle" font-family="Comic" font-size="30" fill="#8a90b8">water (εᵣ = 80) · closed surface</text>
+</g>
+<text x="825" y="362" text-anchor="end" font-family="Comic" font-size="30" fill="#ffd166">closed surface</text>
 </svg>"""
 
 CSS2 = """.pyq{align-self:flex-start;margin-top:18px;font:30px Comic;color:#090e26;background:#5be49b;border-radius:30px;padding:8px 24px}
@@ -60,8 +64,8 @@ CSS3 = """.fr{display:inline-flex;flex-direction:column;align-items:center;verti
 
 S1 = f"""{TAG}{PYQ}
 <h1 style="font-size:66px;margin-top:24px">Gauss's law: Christmas exam-ൽ <span class="y">7-ൽ 5</span> തവണ! ⚡</h1>
-<div class="sub" style="font-size:44px;margin-top:14px;color:#fff">Water-ൽ ഉള്ള closed surface-നുള്ളിൽ ഈ charges. ആകെ <span class="c">electric flux</span> എത്ര?</div>
-{art(540)}
+<div class="sub" style="font-size:42px;margin-top:12px;color:#fff;line-height:1.4">എല്ലാം <span class="c">water</span>-ൽ (εᵣ = 80) ആണ്. Closed surface-ലൂടെ ആകെ <span class="c">electric flux</span> എത്ര?</div>
+{art(520)}
 <div class="opts" style="margin-top:14px">
 <div class="opt"><b>A</b>{fr('3q','ε₀')}</div><div class="opt"><b>B</b>{fr('11q','80ε₀')}</div>
 <div class="opt"><b>C</b>{fr('3q','80ε₀')}</div><div class="opt"><b>D</b>{fr('240q','ε₀')}</div></div>
@@ -73,7 +77,7 @@ STB = f"""{TAG}{PYQ}
 {art(620)}
 <div class="sub" style="text-align:center;font-size:46px">q<sub>enc</sub> = −q + 2q − 3q + 5q = <span class="g">3q</span></div>
 <div class="eq">φ = {fr('q<sub>enc</sub>','ε₀ εᵣ')} = {fr('3q','80ε₀')}</div>
-<div class="sub" style="text-align:center;font-size:42px;margin-top:20px">Charges sign-ഓടെ കൂട്ടണം. Medium-ൽ ε₀-ന് പകരം <span class="c">ε₀εᵣ</span>.</div>"""
+<div class="sub" style="text-align:center;font-size:42px;margin-top:20px">Charges sign-ഓടെ കൂട്ടണം. Surface മുഴുവൻ water-ൽ ആയതുകൊണ്ട് ε₀-ന് പകരം <span class="c">ε₀εᵣ</span>.</div>"""
 
 def page(body, h, top, bot, fb):
     return f"<html><head><meta charset='utf-8'><style>{CSS % (h, top, bot, fb)}{CSS2}{CSS3}</style></head><body><div class='wrap'>{body}</div>{FOOT}</body></html>"

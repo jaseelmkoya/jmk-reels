@@ -7,3 +7,4 @@
 - 2026-11-27 Fri · Real life · Pressure cooker — boiling point vs pressure, Munnar ≈95 °C (Plus One Ch10 Thermal Properties; Christmas 2024 Q9)
 - 2026-11-28 Sat · Space fact · Sun is 8 min old — light travel time, light year = distance (Plus One Ch1 Units and Measurements)
 - 2026-11-29 Sun · This-or-that · Christmas exam: Derivation vs Numerical — which is easier? (Plus One & Plus Two, study tips in story)
+- 2026-11-30 Mon · Quiz · Gauss's law — flux through closed surface in water, 3q/80ε₀ (Plus Two Christmas 2025 Q4, Electric Charges and Fields)

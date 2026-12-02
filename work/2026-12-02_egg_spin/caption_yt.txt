@@ -1,0 +1,13 @@
+മുട്ട പൊട്ടിക്കാതെ പച്ചയോ പുഴുങ്ങിയതോ എന്ന് അറിയാമോ? 🥚
+മേശപ്പുറത്ത് കറക്കി നോക്കൂ: പുഴുങ്ങിയത് വേഗത്തിൽ, ഏറെ നേരം കറങ്ങും. പച്ചമുട്ട ആടിയാടി വേഗം നിൽക്കും.
+കാരണം inertia: പച്ചമുട്ടയിലെ liquid തോടിനൊപ്പം ഉടനെ കറങ്ങില്ല, friction energy കളയുന്നു.
+Twist: ഒരു നിമിഷം വിരൽ കൊണ്ട് നിർത്തി വിട്ടാൽ പച്ചമുട്ട തനിയെ വീണ്ടും കറങ്ങും (inertia of motion)!
+Bonus: പുഴുങ്ങിയ മുട്ട നല്ല വേഗത്തിൽ കറക്കിയാൽ എഴുന്നേറ്റ് നിൽക്കും (Moffatt & Shimomura, Nature 2002).
+
+📝 PYQ: Plus One March 2019, March 2021, Model Exam 2024, Model Exam 2026 (4 തവണ!)
+❓ Linear motion-ലെ mass-ന്റെ rotational analogue ഏത്?
+A) Torque  B) Moment of inertia
+ഉത്തരം കമന്റിൽ പറയൂ 👇 വീട്ടിൽ try ചെയ്ത് നോക്കൂ!
+Subscribe ചെയ്യൂ 🔔
+
+#physicsinmalayalam #plusonephysics #keralasyllabus #momentofinertia #rotationalmotion #eggexperiment

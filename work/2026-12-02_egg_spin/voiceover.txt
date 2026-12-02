@@ -1,0 +1,40 @@
+EGG SPIN REEL — VOICE-OVER SCRIPT (79 സെക്കൻഡ് + 4 s end-card) · No voice in the delivered video; use this if you record your own.
+
+[0:00 – 0:02]  (Hook text on screen)
+"മുട്ട പൊട്ടിക്കാതെ പച്ചയോ പുഴുങ്ങിയതോ എന്ന് അറിയാമോ?"
+
+[0:02 – 0:08]  (Hook — RAW or BOILED? രണ്ട് മുട്ട കറങ്ങുന്നു)
+"രണ്ട് മുട്ട: ഒന്ന് പച്ച, ഒന്ന് പുഴുങ്ങിയത്. പൊട്ടിക്കാതെ എങ്ങനെ അറിയാം? കറക്കി നോക്കൂ!"
+
+[0:08 – 0:15]  (SPIN TEST)
+"ഒന്ന് വേഗത്തിൽ, ഏറെ നേരം കറങ്ങുന്നു. മറ്റേത് ആടിയാടി — വേഗം നിൽക്കുന്നു! ഏതാണ് പച്ചമുട്ട?"
+
+[0:15 – 0:21]  (WHY? INERTIA! — cut-away മുട്ടകൾ)
+"പുഴുങ്ങിയ മുട്ടയുടെ ഉള്ള് solid. തോടും ഉള്ളും ഒന്നിച്ച് ഒരു rigid body പോലെ കറങ്ങുന്നു."
+
+[0:21 – 0:28]  (WHY? INERTIA! — cut-away മുട്ടകൾ)
+"പച്ചമുട്ടയിൽ liquid. തോട് കറങ്ങിയാലും inertia കാരണം ഉള്ളിലെ liquid ഉടനെ കൂടെ കറങ്ങില്ല."
+
+[0:28 – 0:35]  (WHY? INERTIA! — cut-away മുട്ടകൾ)
+"Liquid-നും തോടിനും ഇടയിലെ friction (viscosity) energy കളയുന്നു — അതുകൊണ്ട് പച്ചമുട്ട വേഗം നിൽക്കുന്നു."
+
+[0:35 – 0:39]  (STOP TEST — വിരൽ കൊണ്ട് നിർത്തുന്നു)
+"Twist: കറങ്ങുന്ന മുട്ടയെ വിരൽ കൊണ്ട് ഒരു നിമിഷം നിർത്തി, വിടൂ..."
+
+[0:39 – 0:47]  (STOP TEST — വിരൽ കൊണ്ട് നിർത്തുന്നു)
+"പച്ചമുട്ട തനിയെ വീണ്ടും കറങ്ങും! ഉള്ളിലെ liquid അപ്പോഴും കറങ്ങുകയാണ് — inertia of motion. അത് തോടിനെ വലിക്കുന്നു."
+
+[0:47 – 0:53]  (STOP TEST — വിരൽ കൊണ്ട് നിർത്തുന്നു)
+"പുഴുങ്ങിയ മുട്ട അവിടെ തന്നെ നിൽക്കും — ഉള്ളും പുറവും ഒന്നിച്ച് നിന്നു."
+
+[0:53 – 1:01]  (BONUS — മുട്ട എഴുന്നേറ്റ് നിൽക്കുന്നു / Moment of inertia card)
+"Bonus: പുഴുങ്ങിയ മുട്ട നല്ല വേഗത്തിൽ കറക്കിയാൽ അത് എഴുന്നേറ്റ് നിൽക്കും! 2002-ൽ Nature-ൽ ഇതിന്റെ കാരണം വന്നു."
+
+[1:01 – 1:08]  (BONUS — മുട്ട എഴുന്നേറ്റ് നിൽക്കുന്നു / Moment of inertia card)
+"കറക്കത്തിലെ inertia-യുടെ അളവ്: moment of inertia — rotational analogue of mass."
+
+[1:08 – 1:19]  (QUIZ — PYQ · Plus One March 2019, March 2021, Model Exam 2024, Model Exam 2026)
+"നാല് exam-ൽ വന്ന ചോദ്യം: Linear motion-ലെ mass-ന്റെ rotational analogue ഏത്? A, Torque. B, Moment of inertia. ഉത്തരം കമന്റിൽ പറയൂ! Follow ചെയ്യൂ."
+
+ഉത്തരം: B) Moment of inertia (I = Σmr²).
+Names for voice: കീത്ത് മോഫറ്റ്, യുതാക ഷിമോമുറ (Nature, രണ്ടായിരത്തി രണ്ട്).

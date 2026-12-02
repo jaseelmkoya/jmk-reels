@@ -7,7 +7,7 @@ SCHEDULED
 - Last 14 days: EMI, black hole, projectile, work-energy, prism, laws-of-motion mistakes (action-reaction, first law, mass/weight, impulse unit — not circular motion), pressure cooker, light time, opinion, Gauss, AC → banked road not repeated.
 - No reel/video mention (grep clean). Footer "@jmk.space" + "JMK Space" on all 6 images.
 - add_repo tool not offered; existing clone fetched (main = origin/main).
-- Rebuild: fonts + icons in this folder; python3 build.py → out/*.png → JPEG.
+- Rebuild: copy tools/fonts (Anek Bold/ExtraBold/SemiBold, comic-neue 700) here; icons are here; python3 build.py → out/*.png → JPEG.
 ## Accuracy check
 - Label: plus-one-physics-christmas-pyq 2025 5-mark section (Q26–29), Q27 "Banked road: mark N and f; derive max safe speed" → "PYQ · Plus One Christmas Exam 2025 · Q27 (5 marks)". Question on slide 2 is a faithful English rendering of that entry (no verbatim claim).
 - Hook "7-ൽ 5": skill rank 1 — banked road in 2017 Q23, 2018 Q19, 2022 Q26, 2024 Q29, 2025 Q27 = 5 of 7 papers; level road 2019 Q26, 2023 Q27 → curved-road speed 7/7 ✓.

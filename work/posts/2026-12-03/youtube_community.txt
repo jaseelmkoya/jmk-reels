@@ -1,0 +1,5 @@
+Current Electricity-ൽ students സ്ഥിരം ചെയ്യുന്ന 4 തെറ്റുകൾ ⚠️
+✓ നീളം കൂടിയാൽ resistance കൂടും — resistivity അല്ല
+✓ Drift velocity വളരെ ചെറുത് (≈ 1 mm/s) · Temperature ↑ → metals ρ ↑, semiconductors ρ ↓
+✓ Terminal voltage V = ε − Ir (open circuit-ൽ മാത്രം V = ε)
+Subscribe ചെയ്യൂ 🔔

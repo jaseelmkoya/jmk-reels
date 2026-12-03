@@ -10,3 +10,4 @@
 - 2026-11-30 Mon · Quiz · Gauss's law — flux through closed surface in water, 3q/80ε₀ (Plus Two Christmas 2025 Q4, Electric Charges and Fields)
 - 2026-12-01 Tue · Formula card · Alternating Current: rms, X_L, X_C, LCR impedance, resonance, Q, power factor, transformer (Plus Two Ch7)
 - 2026-12-02 Wed · PYQ carousel · Banked road maximum safe speed derivation (Plus One Christmas 2025 Q27, Laws of Motion; 5/7 Christmas papers)
+- 2026-12-03 Thu · Mistakes · Current Electricity: resistivity vs resistance, drift velocity ≈1 mm/s, ρ vs temperature (metal/semiconductor; Christmas 2025 Q6), terminal voltage V = ε − Ir (Plus Two Ch3)

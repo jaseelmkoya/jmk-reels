@@ -11,3 +11,4 @@
 - 2026-12-01 Tue · Formula card · Alternating Current: rms, X_L, X_C, LCR impedance, resonance, Q, power factor, transformer (Plus Two Ch7)
 - 2026-12-02 Wed · PYQ carousel · Banked road maximum safe speed derivation (Plus One Christmas 2025 Q27, Laws of Motion; 5/7 Christmas papers)
 - 2026-12-03 Thu · Mistakes · Current Electricity: resistivity vs resistance, drift velocity ≈1 mm/s, ρ vs temperature (metal/semiconductor; Christmas 2025 Q6), terminal voltage V = ε − Ir (Plus Two Ch3)
+- 2026-12-04 Fri · Real life · Car safe in lightning — electrostatic shielding, E = 0 in cavity; charged shell field (Plus Two Ch1; Christmas 2023 Q15)

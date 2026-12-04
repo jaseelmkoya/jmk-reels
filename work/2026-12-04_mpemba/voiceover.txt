@@ -1,0 +1,17 @@
+MPEMBA EFFECT — VOICE-OVER SCRIPT (86 s + 4 s end-card; no voice in the delivered video)
+[0:00 – 0:02.4]  (HOT vs COLD — freezer, ഏത് ആദ്യം ice ആകും?)
+"ഏത് ആദ്യം ice ആകും?"
+[0:02.4 – 0:08.4]  ചൂടുവെള്ളം തണുത്ത വെള്ളത്തേക്കാൾ വേഗം ice ആകുമോ? ഒരു സ്കൂൾ കുട്ടി പറഞ്ഞു: ആകും!
+[0:08.7 – 0:14.1]  (TANZANIA · 1963) ആയിരത്തി തൊള്ളായിരത്തി അറുപത്തിമൂന്ന്, Tanzania. പതിമൂന്ന് വയസ്സുള്ള എറാസ്റ്റോ എംപെംബ സ്കൂളിൽ ice cream ഉണ്ടാക്കുകയായിരുന്നു.
+[0:14.1 – 0:19.5]  Freezer-ൽ സ്ഥലം കിട്ടാൻ, ചൂടുള്ള milk mix തണുക്കാൻ കാത്തുനിൽക്കാതെ നേരെ വെച്ചു.
+[0:19.5 – 0:24.7]  അത്ഭുതം! അവന്റെ ചൂടുള്ള mix ആണ് ആദ്യം ice cream ആയത്!
+[0:24.7 – 0:29.2]  (HA HA!) പറഞ്ഞപ്പോൾ teacher തെറ്റാണെന്ന് പറഞ്ഞു, കൂട്ടുകാർ കളിയാക്കി ചിരിച്ചു.
+[0:29.5 – 0:36.0]  (ASK WHY?) പക്ഷേ എംപെംബ ചോദ്യം ഉപേക്ഷിച്ചില്ല. സ്കൂളിൽ വന്ന physicist ഡോക്ടർ ഡെനിസ് ഓസ്ബോണിനോട് ചോദിച്ചു: എന്തുകൊണ്ട്?
+[0:36.0 – 0:43.2]  (PAPER · 1969) ഓസ്ബോൺ lab-ൽ പരീക്ഷിച്ചു. ആയിരത്തി തൊള്ളായിരത്തി അറുപത്തിയൊമ്പതിൽ ഇരുവരും ചേർന്ന് paper എഴുതി — ഇന്ന് പേര് Mpemba effect!
+[0:43.5 – 0:50.6]  (Newton's law of cooling graph) എന്താണ് ഇതിലെ വിചിത്രം? Newton's law of cooling: തണുക്കുന്ന rate, temperature difference-ന് proportional.
+[0:50.6 – 0:57.8]  ചൂടുവെള്ളം ആദ്യം വേഗം തണുക്കും — പക്ഷേ തണുത്ത വെള്ളത്തിന്റെ temperature-ലൂടെ കടന്നുപോകണം. പിന്നെ എങ്ങനെ മുന്നിലെത്തും?
+[0:58.1 – 1:04.1]  (WHY? NOBODY'S SURE) ശാസ്ത്രജ്ഞരുടെ ഊഹങ്ങൾ: evaporation കൊണ്ട് mass കുറയുന്നു, convection, dissolved gases, supercooling.
+[1:04.1 – 1:09.7]  (STILL DEBATED) ട്വിസ്റ്റ്: രണ്ടായിരത്തി പതിനാറിലെ ശ്രദ്ധയോടെയുള്ള experiments-ൽ ഇത് കണ്ടില്ല! ഇന്നും debate തുടരുന്നു.
+[1:09.7 – 1:15.5]  (NEVER STOP ASKING) കളിയാക്കിയ ചോദ്യം അറുപത് വർഷമായി physicists-നെ ചിന്തിപ്പിക്കുന്നു. ചോദ്യം ചോദിക്കാൻ മടിക്കരുത്!
+[1:15.5 – 1:26.0]  (QUIZ TIME · PYQ · Plus One March 2024 · March 2025) "Plus One March ഇരുപത്തിനാലിലും ഇരുപത്തിയഞ്ചിലും വന്ന ചോദ്യം: Newton's law of cooling പ്രകാരം ഒരു body തണുക്കുന്ന rate ആശ്രയിക്കുന്നത്? A — body-യും surroundings-ഉം തമ്മിലുള്ള temperature difference, B — body-യുടെ colour മാത്രം. നിങ്ങളുടെ ഊഹം: HOT ആണോ COLD ആണോ ആദ്യം ice? കമന്റിൽ പറയൂ! Follow ചെയ്യൂ."
+ANSWER: A (Newton's law of cooling: rate of heat loss ∝ temperature difference between body and surroundings). PYQ: Plus One March 2024 + Plus One March 2025 ("State Newton's law of cooling").

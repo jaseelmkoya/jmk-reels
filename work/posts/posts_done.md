@@ -12,3 +12,4 @@
 - 2026-12-02 Wed · PYQ carousel · Banked road maximum safe speed derivation (Plus One Christmas 2025 Q27, Laws of Motion; 5/7 Christmas papers)
 - 2026-12-03 Thu · Mistakes · Current Electricity: resistivity vs resistance, drift velocity ≈1 mm/s, ρ vs temperature (metal/semiconductor; Christmas 2025 Q6), terminal voltage V = ε − Ir (Plus Two Ch3)
 - 2026-12-04 Fri · Real life · Car safe in lightning — electrostatic shielding, E = 0 in cavity; charged shell field (Plus Two Ch1; Christmas 2023 Q15)
+- 2026-12-05 Sat · Space fact · ISS gravity ≈ 89% (g′ = 8.7 m/s²), weightlessness = free fall, v ≈ 7.7 km/s, T ≈ 93 min, 16 sunrises (Plus One Ch7 Gravitation)

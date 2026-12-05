@@ -1,0 +1,11 @@
+Space Station-ൽ gravity ഇല്ല എന്നാണോ കരുതിയത്? 🛰️
+
+ISS ഭൂമിക്ക് ≈ 400 km മുകളിലാണ്. അവിടെ g′ = g(R/(R+h))² ≈ 8.7 m/s² — ഭൂമിയിലെ ≈ 89%!
+Astronauts float ചെയ്യുന്നത് gravity ഇല്ലാത്തതുകൊണ്ടല്ല — ISS-ഉം അവരും ഒരുമിച്ച് free fall ചെയ്യുന്നതുകൊണ്ടാണ് (normal reaction N = 0 → weightlessness).
+Orbital speed v = √(GM/r) ≈ 7.7 km/s, ഒരു round ≈ 93 min → ദിവസം ≈ 16 sunrise 🌅
+
+Lift-ന്റെ cable പൊട്ടി free fall ചെയ്താൽ അതിനുള്ളിൽ നിങ്ങളുടെ weight എത്ര? Comment ചെയ്യൂ 👇
+Save ചെയ്തു വെച്ചോ 📌 · Friends-ന് share ചെയ്യൂ
+Follow ചെയ്യൂ 🔔 @jmk.space
+
+#plusonephysics #gravitation #physicsmalayalam #keralasyllabus #space #ISS

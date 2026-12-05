@@ -1,0 +1,16 @@
+PASCAL'S LAW / HYDRAULIC LIFT — VOICE-OVER SCRIPT (74 സെക്കൻഡ് + 4 s end-card) — video has no voice; JMK may record this.
+[0:00 – 0:08]  (Hook: ONE FINGER, ONE CAR?)
+"ഈ viral 'Pascal magic' കണ്ടോ? ഒരു വിരൽ കൊണ്ട് ഒരു car പൊക്കാമോ? Service station-ലെ hydraulic lift നോക്കൂ!"
+[0:08 – 0:13]  (finger pushes the small piston, car rises)
+"ചെറിയ piston അമർത്തുന്നു... അപ്പുറത്തെ വലിയ piston car-നെ പൊക്കുന്നു!"
+[0:13 – 0:20]  (PASCAL'S LAW card — English-ൽ വായിക്കുക)
+"കാരണം Pascal's law: Pressure applied to an enclosed fluid is transmitted undiminished to every part. അടച്ച liquid-ൽ കൊടുക്കുന്ന pressure എല്ലാ ഭാഗത്തും കുറയാതെ എത്തുന്നു."
+[0:20 – 0:33]  (P = F/A, F₂ = F₁ × A₂/A₁)
+"Pressure equals force by area. രണ്ട് piston-ലും pressure ഒന്നുതന്നെ. അപ്പോൾ വലിയ area-യിൽ വലിയ force! Area നൂറ് മടങ്ങ് എങ്കിൽ force-ഉം നൂറ് മടങ്ങ് — നൂറ് newton കൊണ്ട് പതിനായിരം newton."
+[0:33 – 0:47]  (Twist: NO FREE ENERGY, d₁ long, d₂ short)
+"പക്ഷേ ഇത് free energy അല്ല! ചെറിയ piston ഏറെ താഴണം, car കുറച്ചേ ഉയരൂ. Liquid-ന്റെ volume മാറില്ല: A one d one equals A two d two. അതുകൊണ്ട് work, F into d, രണ്ടിടത്തും ഒന്ന്."
+[0:47 – 1:04]  (History: Blaise Pascal, 1 Pa = 1 N m⁻², 1795 Hydraulic press)
+"ആയിരത്തി അറുനൂറുകളിൽ France-ലെ ബ്ലെയ്സ് പാസ്കൽ ഈ law പറഞ്ഞു. Pressure-ന്റെ SI unit pascal അദ്ദേഹത്തിന്റെ പേരിൽ. ആയിരത്തി എഴുനൂറ്റി തൊണ്ണൂറ്റി അഞ്ചിൽ ജോസഫ് ബ്രാമ hydraulic press patent ചെയ്തു. ഇന്ന് car lift, hydraulic brakes, excavator — എല്ലാം ഇതേ law!"
+[1:04 – 1:14]  (QUIZ — PYQ · Plus One Model Exam 2022 · Improvement (Say) 2022 · March 2014)
+"Quiz time! Plus One Model Exam 2022, Improvement 2022, March 2014 — മൂന്ന് തവണ വന്ന ചോദ്യം: Hydraulic lift പ്രവർത്തിക്കുന്നത് ഏത് law അനുസരിച്ച്? A — Newton's third law, B — Pascal's law. ഉത്തരം കമന്റിൽ പറയൂ! Follow ചെയ്യൂ."
+ഉത്തരം: B) Pascal's law. (Hydraulic lift working: March 2021, March 2022, March 2024 — 3–4 mark.)

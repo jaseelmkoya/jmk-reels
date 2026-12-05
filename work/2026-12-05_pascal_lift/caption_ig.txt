@@ -1,0 +1,17 @@
+ഒരു വിരൽ കൊണ്ട് ഒരു car പൊക്കാമോ? 🤯
+Service station-ലെ hydraulic lift-ന്റെ രഹസ്യം: Pascal's law!
+അടച്ച liquid-ൽ കൊടുക്കുന്ന pressure എല്ലായിടത്തും കുറയാതെ എത്തുന്നു → P = F/A → വലിയ area-യിൽ വലിയ force.
+Twist: free energy അല്ല — ചെറിയ piston ഏറെ താഴണം, car കുറച്ചേ ഉയരൂ (F₁d₁ = F₂d₂).
+
+📘 Pascal's law: Pressure applied to an enclosed fluid is transmitted undiminished to every part.
+⚖️ F₂ = F₁ × A₂ / A₁
+
+❓ Hydraulic lift പ്രവർത്തിക്കുന്നത് ഏത് law അനുസരിച്ച്?
+A) Newton's 3rd law  B) Pascal's law
+📝 PYQ: Plus One Model Exam 2022 · Plus One Improvement (Say) 2022 · Plus One March 2014
+ഉത്തരം കമന്റിൽ പറയൂ! 👇
+
+🎬 Viral hook: "Magic of Pascal's Law" — Vigyan Recharge (YouTube). ഈ reel-ലെ animation ഞങ്ങളുടേത്.
+Follow ചെയ്യൂ 🔔
+
+#physicsinmalayalam #plusonephysics #keralasyllabus #pascalslaw #hydrauliclift #fluidmechanics

@@ -16,3 +16,24 @@
 | 28 Nov | Sat | Space fact (Sun 8 min) | 184 | 4 | 0 | 0 |
 - Spikes come from shares: 15 Nov opinion (31) and 24 Nov formula card (36). Not yet a 2-week pattern (Fluids formula card only 138) → no format change. Quizzes lowest reach (130–199) and almost no comments.
 - Note: no Sunday feed post on 22 Nov.
+
+## Review 2026-12-06 (Sun) — feed posts 23 Nov–5 Dec (numbers as of 6 Dec)
+| Date | Day | Format | Views | Likes | Comments | Shares |
+|---|---|---|---|---|---|---|
+| 23 Nov | Mon | Quiz (projectile 30/60, P1 Christmas) | 11049 | 81 | 7 | 71 |
+| 24 Nov | Tue | Formula card (Work-Energy-Power) | 12815 | 119 | 0 | 433 |
+| 25 Nov | Wed | PYQ carousel (prism, P2 Christmas) | 6892 | 36 | 0 | 26 |
+| 26 Nov | Thu | Mistakes (Laws of Motion) | 14308 | 98 | 0 | 136 |
+| 27 Nov | Fri | Real life (pressure cooker) | 9094 | 49 | 0 | 34 |
+| 28 Nov | Sat | Space fact (Sun 8 min) | 6934 | 28 | 0 | 9 |
+| 29 Nov | Sun | This-or-that (derivation vs numerical) | 9838 | 71 | 47 | 5 |
+| 30 Nov | Mon | Quiz (Gauss's law, P2 Christmas) | 3222 | 14 | 1 | 0 |
+| 1 Dec | Tue | Formula card (AC) | 9796 | 60 | 0 | 89 |
+| 2 Dec | Wed | PYQ carousel (banked road, P1 Christmas) | 37397 | 235 | 3 | 1101 |
+| 3 Dec | Thu | Mistakes (Current Electricity) | 6409 | 8 | 0 | 9 |
+| 4 Dec | Fri | Real life (car in lightning) | 5542 | 17 | 0 | 2 |
+| 5 Dec | Sat | Space fact (ISS gravity) | 5141 | 13 | 0 | 6 |
+- Whole account jumped (most posts 5k–15k views vs 130–1.5k a week ago).
+- Shares drive reach: Christmas-exam study posts win — banked-road PYQ carousel 37k/1101 shares; formula cards 2 weeks in a row (433, 89 shares). Opinion posts win comments (29 Nov: 47).
+- Space-fact and real-life posts lowest shares 2 weeks running. Quizzes mixed (P1 11k vs P2 3.2k).
+- Suggest to JMK: during Christmas season, lean more on formula cards / PYQ derivation carousels (e.g. Sat space fact → exam-linked fact).

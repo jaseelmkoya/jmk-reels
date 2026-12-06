@@ -13,3 +13,4 @@
 - 2026-12-03 Thu · Mistakes · Current Electricity: resistivity vs resistance, drift velocity ≈1 mm/s, ρ vs temperature (metal/semiconductor; Christmas 2025 Q6), terminal voltage V = ε − Ir (Plus Two Ch3)
 - 2026-12-04 Fri · Real life · Car safe in lightning — electrostatic shielding, E = 0 in cavity; charged shell field (Plus Two Ch1; Christmas 2023 Q15)
 - 2026-12-05 Sat · Space fact · ISS gravity ≈ 89% (g′ = 8.7 m/s²), weightlessness = free fall, v ≈ 7.7 km/s, T ≈ 93 min, 16 sunrises (Plus One Ch7 Gravitation)
+- 2026-12-06 Sun · This-or-that · Christmas exam: scariest chapter? Plus One 1A–1D (Motion in a Plane, Laws of Motion, Rotational Motion, Gravitation) / Plus Two 2A–2D (Capacitance, Moving Charges, AC, Ray Optics); story = must-study question per chapter

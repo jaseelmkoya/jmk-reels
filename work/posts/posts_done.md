@@ -15,3 +15,4 @@
 - 2026-12-05 Sat · Space fact · ISS gravity ≈ 89% (g′ = 8.7 m/s²), weightlessness = free fall, v ≈ 7.7 km/s, T ≈ 93 min, 16 sunrises (Plus One Ch7 Gravitation)
 - 2026-12-06 Sun · This-or-that · Christmas exam: scariest chapter? Plus One 1A–1D (Motion in a Plane, Laws of Motion, Rotational Motion, Gravitation) / Plus Two 2A–2D (Capacitance, Moving Charges, AC, Ray Optics); story = must-study question per chapter
 - 2026-12-07 Mon · Quiz · Conservation of angular momentum — dancer pulls arms in, ω increases (Plus One Christmas 2019 Q2, Rotational Motion; 5/7 Christmas papers)
+- 2026-12-08 Tue · Formula card · Motion in a Straight Line: v_av, v, a, graphs, equations of motion, nth second, stopping distance, vertical throw, relative velocity (Plus One Ch2; Christmas 6/7 v–t derivation)

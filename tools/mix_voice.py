@@ -56,6 +56,10 @@ def sfx(kind):
         y = 0.55 * tone + 0.6 * bandnoise(n, 1800, 4500)
         e = np.minimum(1, t / 0.04) * np.minimum(1, (t[-1] - t) / 0.2)
         return y * e * 0.11
+    if kind == "snap":  # sharp dry crack (spaghetti / stick breaking)
+        n = int(0.18 * SR); t = np.arange(n) / SR
+        y = bandnoise(n, 1500, 9000) * np.exp(-t * 70) + 0.5 * bandnoise(n, 300, 1500) * np.exp(-t * 40)
+        return y * 0.7
     if kind == "thud":
         n = int(0.35 * SR); t = np.arange(n) / SR
         y = np.sin(2 * np.pi * 65 * t) * np.exp(-t * 14) + 0.3 * bandnoise(n, 60, 600) * np.exp(-t * 30)

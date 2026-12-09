@@ -16,4 +16,4 @@
 - 2026-12-06 Sun · This-or-that · Christmas exam: scariest chapter? Plus One 1A–1D (Motion in a Plane, Laws of Motion, Rotational Motion, Gravitation) / Plus Two 2A–2D (Capacitance, Moving Charges, AC, Ray Optics); story = must-study question per chapter
 - 2026-12-07 Mon · Quiz · Conservation of angular momentum — dancer pulls arms in, ω increases (Plus One Christmas 2019 Q2, Rotational Motion; 5/7 Christmas papers)
 - 2026-12-08 Tue · Formula card · Motion in a Straight Line: v_av, v, a, graphs, equations of motion, nth second, stopping distance, vertical throw, relative velocity (Plus One Ch2; Christmas 6/7 v–t derivation)
-- 2026-12-09 Wed · PYQ carousel · Motional emf ε = Blv derivation + plane wings ε = B_V l v (Plus Two Christmas 2025 Q26, EMI; 4/7 Christmas papers; 2017 Q16 numerical 1.5 mV)
+- 2026-12-09 Wed · PYQ carousel · Projectile H, T, R derivation + v–t graph + 28 m/s 30° numerical (Plus One Christmas 2024 Q26, Motion in a Plane; 6/7 Christmas papers) — replaced a Plus Two motional emf post after the Plus Two exam was over

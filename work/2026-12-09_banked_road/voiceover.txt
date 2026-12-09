@@ -1,0 +1,16 @@
+BANKED ROAD — CHRISTMAS EXAM EVE — VOICE-OVER SCRIPT (85 സെക്കൻഡ് + 4 s end-card) — video has no voice; JMK may record this.
+[0:00 – 0:08]  (Hook: 7 OUT OF 7 YEARS! · year chips 2017–2025)
+"നാളെ Plus One Christmas exam! ഏഴ് വർഷത്തെ paper-ലും വന്ന derivation: വളവിലെ maximum speed!"
+[0:08 – 0:15]  (circular road, car turning)
+"ചുരം റോഡിലെ വളവുകൾ ചെരിഞ്ഞിരിക്കുന്നത് എന്തിന്? അഞ്ച് തവണ banked road, രണ്ട് തവണ level road."
+[0:15 – 0:27]  (LEVEL ROAD: arrow mv²/R to centre, rain, SKID!)
+"വളവ് തിരിയാൻ centripetal force വേണം: m v square by R, വളവിന്റെ centre-ലേക്ക്. നിരപ്പായ റോഡിൽ അത് തരുന്നത് friction മാത്രം — v max equals root of mu s R g. മഴയത്ത് mu s കുറയും, car skid ചെയ്യും!"
+[0:27 – 0:46]  (BANKED ROAD: mg, N, f arrows; N cosθ, N sinθ; equations card)
+"Banked road: പുറംവശം ഉയർത്തി റോഡ് theta ചെരിച്ചു. mg താഴേക്ക്, N റോഡിന് perpendicular, f ചരിവിലൂടെ താഴേക്ക്. Vertical: N cos theta equals mg plus f sin theta. Horizontal: N sin theta plus f cos theta equals m v square by R."
+[0:46 – 0:59]  (THE DERIVATION: divide → v max formula; Christmas 2017 · 2022 · 2024 · 2025: 5 marks)
+"f equals mu s N കൊടുത്ത്, രണ്ട് equation-ഉം divide ചെയ്താൽ v max കിട്ടും: v max equals root of R g into mu s plus tan theta, by one minus mu s tan theta. Friction മാത്രമല്ല, N sin theta-യും centre-ലേക്ക് വലിക്കുന്നു. അതാണ് banking-ന്റെ ഗുണം!"
+[0:59 – 1:14]  (TWIST: NO FRICTION? oil on the road, v₀ = √(Rg tanθ), OPTIMUM SPEED)
+"Twist: mu s പൂജ്യം ആയാലും — എണ്ണ വീണ റോഡ് — car തിരിയും! N sin theta മതി. ആ speed ആണ് optimum speed: v naught equals root of R g tan theta. Tyre-ന് തേയ്മാനം ഏറ്റവും കുറവ്."
+[1:14 – 1:25]  (QUIZ — PYQ · Plus One Improvement (Say) 2023)
+"Quiz time! Plus One Improvement 2023-ലെ ചോദ്യം: Banked road-ൽ tyre-ന്റെ തേയ്മാനം ഒഴിവാക്കാനുള്ള optimum speed ഏത്? A — root of R g tan theta, B — root of mu s R g. ഉത്തരം കമന്റിൽ പറയൂ! നാളത്തെ exam-ന് All the best! Follow ചെയ്യൂ."
+ഉത്തരം: A) √(Rg tanθ). (B = max speed on a level road.)

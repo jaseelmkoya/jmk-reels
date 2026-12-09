@@ -1,0 +1,16 @@
+7 വർഷവും Christmas exam-ൽ വന്ന derivation ഏത്? 🚗
+ചുരം റോഡിലെ വളവുകൾ ചെരിഞ്ഞിരിക്കുന്നത് എന്തിന്? Banked road!
+വളവ് തിരിയാൻ centripetal force (mv²/R) വേണം — level road-ൽ friction മാത്രം, banked road-ൽ N sinθ-ഉം സഹായിക്കും.
+Twist: μs = 0 ആയാലും car തിരിയും → optimum speed v₀ = √(Rg tanθ).
+
+📘 Banked road: v max = √[Rg (μs + tanθ) / (1 − μs tanθ)] · Level road: v max = √(μs R g)
+📅 Christmas Exam: banked road 2017, 2018, 2022, 2024, 2025 · level road 2019, 2023
+
+❓ Banked road-ൽ tyre-ന്റെ തേയ്മാനം ഒഴിവാക്കാനുള്ള optimum speed?
+A) √(Rg tanθ)  B) √(μs R g)
+📝 PYQ: Plus One Improvement (Say) 2023
+ഉത്തരം കമന്റിൽ പറയൂ! 👇 നാളത്തെ exam-ന് All the best! 💪
+
+#physicsinmalayalam #plusonephysics #christmasexam #bankedroad #shorts
+
+Subscribe ചെയ്യൂ 🔔

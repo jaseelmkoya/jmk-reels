@@ -1,12 +1,11 @@
-# 2026-12-27 · SUN · THIS-OR-THAT — Scariest Plus Two part (A–D)
+# 2026-12-27 · SUN · THIS-OR-THAT — Wave Optics vs Dual Nature (Plus Two December chapters)
 SCHEDULED
-- Feed 2026-12-27 20:30 IST: post_86fba6f1f5cad833
-- Story B: post_9122263221219815 (28 Dec 07:30, study tip per part)
-- Batch run 21 Dec 2026 (Mon, run by hand): this run covers Tue 22 – Mon 28 Dec (feed) and stories 23–29 Dec, the batch a Tuesday run would make; 21 Dec was already SCHEDULED (its story is 22 Dec 07:30).
-- Uploaded via raw.githubusercontent.com (commit 6330fd2); every Uplika byte size matched the local file. Temp copies removed from repo root.
-- build.py = the shared week build script (builds all 7 days, run from any day folder; out/ PNGs then JPEG).
-- Final JPEGs opened with Read: every word, symbol, subscript and Malayalam word intact; footer "@jmk.space" + "JMK Space" with JMK's icons on every image; story text inside y 250–1650; no reel/video/6:30 mention; no "Jaseel M Koya".
+- Feed 27 Dec 20:30 IST: post_fe9121b48a2f4337 (med_3541a9947063710f, 170815 bytes matched)
+- Story B 28 Dec 07:30 IST: post_2e0ca7d41363d397 (med_c1acbb8c2c808ac1, 196552 bytes matched)
+- REPLACED 21 Dec on JMK's feedback (academic plan first, revision only after): the first version ("scariest Plus Two part A–D", all 14 chapters; story with Ch1–9/12–14 tips) was revision of earlier chapters → deleted post_86fba6f1f5cad833 and post_9122263221219815.
+- build.py = shared week script; run `ONLY=2026-12-27 python3 build.py` to rebuild just this day.
 ## Accuracy check
-- Chapter groups match plus-two-physics-material numbering: Ch1–3 electrostatics & current, Ch4–7 magnetism/EMI/AC, Ch8–10 EM waves & optics, Ch11–14 modern physics & electronics ✓.
-- Story tips taken from the material's "Exam favourites" list (Gauss's law, capacitor combinations, Kirchhoff; Biot–Savart, Ampère, galvanometer conversion, transformer; lens maker, prism, YDSE β = λD/d; photoelectric equation, Bohr's postulates, binding energy, rectifiers) ✓. No diagram. Theme: purple 2×2 tiles.
-- No corrections to the material were needed.
+- Chapters = Scheme of Work Nov–Dec for Plus Two: Wave Optics (Ch10), Dual Nature (Ch11) ✓ (material numbering).
+- Story tips vs plus-two-physics-material ★ topics + NCERT: Huygens principle ✓; β = λD/d ✓; Malus I = I0cos²θ ✓; hν = φ0 + K_max ✓; stopping potential depends on frequency, not intensity ✓; λ = h/p ✓.
+- Fringe icon on tile A = equally spaced bars (decorative, no values). No other diagram.
+- Final JPEGs read: Malayalam intact, subscripts render, footer "@jmk.space" + "JMK Space", story text within y 250–1650.

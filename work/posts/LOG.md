@@ -78,3 +78,11 @@ Images + Uplika post ids:
 - 2026-12-26: post1–2.jpg → post_5b034aa979249cfc; storyB.jpg → post_e16bc47816486943 (27 Dec 07:30)
 - 2026-12-27: post1.jpg → post_86fba6f1f5cad833; storyB.jpg → post_9122263221219815 (28 Dec 07:30)
 - 2026-12-28: post1.jpg → post_1269cd1975106a29; storyB.jpg → post_2907aab04577ae06 (29 Dec 07:30)
+
+## 21 Dec 2026 · 08:40 IST · Weekly image posts — 27 Dec fix (academic plan)
+
+JMK: academic plan-ലെ ആ മാസത്തെ chapters-ന് ആദ്യം priority, അതിന് ശേഷം മാത്രം revision.
+27 Dec Sunday post (Plus Two all chapters A–D) + 28 Dec story (Ch1–14 tips) = earlier chapters → revision → replaced with "Wave Optics vs Dual Nature" (December chapters) + study-tip story.
+- Deleted: post_86fba6f1f5cad833, post_9122263221219815
+- New: work/posts/2026-12-27/post1.jpg → post_fe9121b48a2f4337 (27 Dec 20:30); storyB.jpg → post_2e0ca7d41363d397 (28 Dec 07:30)
+- 22–26 and 28 Dec already follow the December chapters (26 Dec Saturday space fact has no syllabus chapter).

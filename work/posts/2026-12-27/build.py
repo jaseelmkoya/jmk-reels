@@ -343,15 +343,19 @@ SUN_CSS = """.t4{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:
 .tile{border-radius:30px;padding:22px 24px;color:#1b1030;min-height:300px;display:flex;flex-direction:column}
 .tile b{font:66px Comic}.tile .n{font-family:Comic,AnekX;font-size:44px;line-height:1.2;margin-top:6px}.tile .c{font:32px Comic;margin-top:auto;opacity:.8}
 .tile .e{font-size:56px;font-family:'Noto Color Emoji'}"""
-SUN = f"""{tag('PLUS TWO PHYSICS · ALL CHAPTERS')}
-<h1 style="font-size:66px;margin-top:24px">Plus Two Physics-ൽ നിങ്ങളെ ഏറ്റവും <span class="a1">പേടിപ്പിക്കുന്ന</span> part? 😰</h1>
-<div class="t4">
-<div class="tile" style="background:#ff7ab6"><div style="display:flex;justify-content:space-between"><b>A</b><span class="e">⚡</span></div><div class="n">Electrostatics &amp; Current</div><div class="c">Ch 1–3</div></div>
-<div class="tile" style="background:#ffd23f"><div style="display:flex;justify-content:space-between"><b>B</b><span class="e">🧲</span></div><div class="n">Magnetism, EMI &amp; AC</div><div class="c">Ch 4–7</div></div>
-<div class="tile" style="background:#7ff0e0"><div style="display:flex;justify-content:space-between"><b>C</b><span class="e">🔦</span></div><div class="n">EM Waves &amp; Optics</div><div class="c">Ch 8–10</div></div>
-<div class="tile" style="background:#a8f07f"><div style="display:flex;justify-content:space-between"><b>D</b><span class="e">⚛️</span></div><div class="n">Modern Physics &amp; Electronics</div><div class="c">Ch 11–14</div></div>
+def fringe_svg():
+    s='<svg width="150" height="90" viewBox="0 0 150 90">'
+    for k in range(-3,4):
+        x=75+k*20
+        s+=f'<rect x="{x-6}" y="4" width="12" height="82" rx="3" fill="#1b1030" opacity="{1 if k==0 else .75}"/>'
+    return s+'</svg>'
+SUN = f"""{tag('PLUS TWO PHYSICS · DECEMBER CHAPTERS')}
+<div class="mid"><h1 style="font-size:68px;margin-top:0">ഈ 2 chapters-ൽ ഏതാണ് നിങ്ങൾക്ക് കൂടുതൽ <span class="a1">പേടി</span>? 😰</h1>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px">
+<div class="tile" style="background:#7ff0e0;min-height:520px"><b>A</b><div style="margin-top:24px">{fringe_svg()}</div><div class="n" style="font-size:54px;margin-top:30px">Wave Optics</div><div class="c">Ch 10</div></div>
+<div class="tile" style="background:#ffd23f;min-height:520px"><b>B</b><div class="e" style="font-size:80px;margin-top:14px">💡⚛️</div><div class="n" style="font-size:54px;margin-top:22px">Dual Nature of Radiation and Matter</div><div class="c">Ch 11</div></div>
 </div>
-<div class="sub" style="text-align:center;font-size:42px;margin-top:24px;color:#fff">Comment ചെയ്യൂ 👇 <span class="a1">A / B / C / D</span></div>"""
+<div class="sub" style="text-align:center;font-size:46px;margin-top:36px;color:#fff">Comment ചെയ്യൂ 👇 <span class="a1">A or B</span></div></div>"""
 
 # =============== MON 28 · QUIZ · THERMAL PROPERTIES (notebook) ===============
 def beaker_svg(w=420):
@@ -442,13 +446,11 @@ def jobs():
               'Steam-ഓ water-ഓ? ഉത്തരം + calculation <span class="a1">post-ൽ</span> 🔥'), 1920, "", DECOR_FRI))
     J.append((d("2026-12-26"), "storyB", "deep", preview_story("deep", tag('SPACE FACT · INTO THE SINGULARITY'), "out/post1.png",
               'Milky Way-യുടെ നടുവിലെ <span class="a1">black hole</span> — full post profile-ൽ 🕳️'), 1920, "", ""))
-    J.append((d("2026-12-27"), "storyB", "purple", f"""{tag('PLUS TWO PHYSICS · ALL CHAPTERS')}
-<h1 style="font-size:64px;margin-top:26px">ഏത് part പേടിയായാലും — <span class="a1">ആദ്യം ഇത് പഠിക്കൂ</span> 📚</h1>
-<div class="tile" style="background:#ff7ab6;min-height:0;margin-top:26px"><div class="n" style="font-size:40px">A · Gauss's law + applications, capacitor combinations, Kirchhoff's rules</div></div>
-<div class="tile" style="background:#ffd23f;min-height:0;margin-top:20px"><div class="n" style="font-size:40px">B · Biot–Savart, Ampère's law, galvanometer → ammeter/voltmeter, transformer</div></div>
-<div class="tile" style="background:#7ff0e0;min-height:0;margin-top:20px"><div class="n" style="font-size:40px">C · Lens maker's formula, prism, YDSE β = λD/d</div></div>
-<div class="tile" style="background:#a8f07f;min-height:0;margin-top:20px"><div class="n" style="font-size:40px">D · Photoelectric equation, Bohr's postulates, binding energy, rectifiers</div></div>
-<div class="sub" style="text-align:center;font-size:38px;margin-top:22px;color:#fff">Exam-ൽ സ്ഥിരം വരുന്ന topics 🎯</div>""", 1920, SUN_CSS, ""))
+    J.append((d("2026-12-27"), "storyB", "purple", f"""{tag('PLUS TWO PHYSICS · DECEMBER CHAPTERS')}
+<h1 style="font-size:64px;margin-top:26px">ഏത് chapter പേടിയായാലും — <span class="a1">ആദ്യം ഇത് പഠിക്കൂ</span> 📚</h1>
+<div class="tile" style="background:#7ff0e0;min-height:0;margin-top:30px"><div class="n" style="font-size:46px">A · Wave Optics</div><div class="n" style="font-family:Comic,AnekS;font-size:40px;margin-top:12px;line-height:1.45">• Huygens principle<br>• YDSE: β = λD/d<br>• Malus's law: I = I<sub>0</sub> cos²θ</div></div>
+<div class="tile" style="background:#ffd23f;min-height:0;margin-top:26px"><div class="n" style="font-size:46px">B · Dual Nature</div><div class="n" style="font-family:Comic,AnekS;font-size:40px;margin-top:12px;line-height:1.45">• hν = φ<sub>0</sub> + K<sub>max</sub><br>• V<sub>0</sub> depends on frequency, not intensity<br>• de Broglie: λ = h/p</div></div>
+<div class="sub" style="text-align:center;font-size:40px;margin-top:28px;color:#fff">Exam-ൽ സ്ഥിരം വരുന്ന topics 🎯</div>""", 1920, SUN_CSS, ""))
     vt, Tm = water_vt_svg(740)
     J.append((d("2026-12-28"), "storyB", "note", f"""{tag('PLUS ONE PHYSICS · THERMAL PROPERTIES OF MATTER',24)}
 <h1 style="font-size:70px;margin-top:28px">ഇന്നലത്തെ quiz-ന്റെ <span class="a1">ഉത്തരം</span> ✅</h1>
@@ -460,6 +462,7 @@ def jobs():
 
 async def main():
     J, Tm = jobs()
+    if os.environ.get("ONLY"): J=[j for j in J if j[0].endswith(os.environ["ONLY"])]
     print("water V min at T =", Tm)
     async with async_playwright() as p:
         b = await p.chromium.launch(args=["--allow-file-access-from-files"])

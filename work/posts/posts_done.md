@@ -23,5 +23,5 @@
 - 2026-12-24 Thu · Mistakes · Fluids: gas viscosity vs temperature, hydraulic lift force not pressure, capillary h ∝ 1/a, soap bubble 4S/R (Plus One Ch9)
 - 2026-12-25 Fri · Real life · Steam burns worse than boiling water — latent heat of vaporisation, 264 J vs 2524 J (Plus One Ch10 Thermal Properties)
 - 2026-12-26 Sat · Space fact · Sagittarius A*: 4 million suns, 26,000+ ly, event horizon inside Mercury's orbit, EHT image 12 May 2022
-- 2026-12-27 Sun · This-or-that · Scariest Plus Two part A–D (Ch1–3 / 4–7 / 8–10 / 11–14); story = must-study topics per part
+- 2026-12-27 Sun · This-or-that · Plus Two December chapters: Wave Optics vs Dual Nature; story = must-study topics per chapter (replaced the all-chapters version per JMK's academic-plan rule)
 - 2026-12-28 Mon · Quiz · Water minimum volume at 4 °C — anomalous expansion (Plus One Improvement (Say) 2023, Thermal Properties)

@@ -37,3 +37,7 @@
 - Shares drive reach: Christmas-exam study posts win — banked-road PYQ carousel 37k/1101 shares; formula cards 2 weeks in a row (433, 89 shares). Opinion posts win comments (29 Nov: 47).
 - Space-fact and real-life posts lowest shares 2 weeks running. Quizzes mixed (P1 11k vs P2 3.2k).
 - Suggest to JMK: during Christmas season, lean more on formula cards / PYQ derivation carousels (e.g. Sat space fact → exam-linked fact).
+
+## Review 2026-12-21 (Mon) — weekly batch run
+- Uplika workspace "jmk.space insta" (connected 17 Dec) lists only the 21 Dec quiz + story, both still scheduled; no posts published 7–20 Dec through Uplika → no new reach numbers this week (older posts sit in the old workspace connection).
+- Last known pattern (6 Dec review): shares drive reach; PYQ derivation carousels and formula cards win; space/real-life lowest shares. No format change this week; Tue formula card + Wed PYQ carousel kept.

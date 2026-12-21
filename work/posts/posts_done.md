@@ -18,3 +18,10 @@
 - 2026-12-08 Tue · Formula card · Motion in a Straight Line: v_av, v, a, graphs, equations of motion, nth second, stopping distance, vertical throw, relative velocity (Plus One Ch2; Christmas 6/7 v–t derivation)
 - 2026-12-09 Wed · PYQ carousel · Projectile H, T, R derivation + v–t graph + 28 m/s 30° numerical (Plus One Christmas 2024 Q26, Motion in a Plane; 6/7 Christmas papers) — replaced a Plus Two motional emf post after the Plus Two exam was over
 - 2026-12-21 Mon · Quiz · Photoelectric effect — intensity ×2 at same frequency → stopping potential unchanged (Plus Two Ch11 Dual Nature; concept question, no PYQ label)
+- 2026-12-22 Tue · Formula card · Wave Optics: Huygens refraction, I = 4I₀cos²(φ/2), bright/dark path difference, YDSE β and x_n, single slit minima, central max 2λ/a, Malus (Plus Two Ch10)
+- 2026-12-23 Wed · PYQ carousel · Work done in an isothermal process W = μRT ln(V₂/V₁) (Plus One Say 2020, Say 2021, Model 2025, Thermodynamics)
+- 2026-12-24 Thu · Mistakes · Fluids: gas viscosity vs temperature, hydraulic lift force not pressure, capillary h ∝ 1/a, soap bubble 4S/R (Plus One Ch9)
+- 2026-12-25 Fri · Real life · Steam burns worse than boiling water — latent heat of vaporisation, 264 J vs 2524 J (Plus One Ch10 Thermal Properties)
+- 2026-12-26 Sat · Space fact · Sagittarius A*: 4 million suns, 26,000+ ly, event horizon inside Mercury's orbit, EHT image 12 May 2022
+- 2026-12-27 Sun · This-or-that · Scariest Plus Two part A–D (Ch1–3 / 4–7 / 8–10 / 11–14); story = must-study topics per part
+- 2026-12-28 Mon · Quiz · Water minimum volume at 4 °C — anomalous expansion (Plus One Improvement (Say) 2023, Thermal Properties)

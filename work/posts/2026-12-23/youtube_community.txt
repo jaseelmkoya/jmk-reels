@@ -1,4 +1,4 @@
-Plus One Physics · Thermodynamics — Say 2020, Say 2021, Model 2025-ൽ വന്ന derivation 🔥
+Plus One Improvement (Say) 2020, Improvement (Say) 2021, Model Exam 2025 — മൂന്നിലും വന്ന derivation 🔥 (Plus One Physics · Thermodynamics)
 Work done in an isothermal process:
 dW = P dV → P = μRT/V → W = μRT ln(V₂/V₁)
 Save ചെയ്തു വെച്ചോ!

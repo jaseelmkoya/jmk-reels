@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>@font-face{font-family:Comic;src:url(fonts/comic-neue-latin-700-normal.ttf)}*{margin:0;padding:0}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/geometries/":"./vendor/addons/","three/addons/environments/":"./vendor/addons/"}}</script></head><body><script type="module">
+import { T, V } from './base.js'; import { ENV } from './envs.js'; import { O } from './objects.js'; import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+let R;
+// cfg: {env, envOpt, cam:{pos,look,fov}, objs:[{n,pos,rot,s,o,labels}], w, h, slices, exposure}. Slices share one camera, so the picture continues across a swipe.
+window.build = async cfg => {
+  await document.fonts.load('60px Comic'); const { w, h, slices = 1 } = cfg;
+  if (!R) { R = new T.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true }); R.shadowMap.enabled = true; R.shadowMap.type = T.PCFSoftShadowMap; R.toneMapping = T.NeutralToneMapping; document.body.appendChild(R.domElement); }
+  R.setPixelRatio(cfg.px ?? 1.5); R.setSize(w, h); R.toneMappingExposure = cfg.exposure ?? 1.05; const s = new T.Scene(); const pm = new T.PMREMGenerator(R); s.environment = pm.fromScene(new RoomEnvironment(), .04).texture; s.environmentIntensity = cfg.envLight ?? .45;
+  if (cfg.env) { if (!ENV[cfg.env]) throw Error('no env ' + cfg.env); ENV[cfg.env](s, cfg.envOpt || {}); if (['sea', 'road', 'neon'].includes(cfg.env)) { const f = s.fog; s.fog = null; s.environment = pm.fromScene(s, .02, .1, 400, { position: V(0, 6, 6) }).texture; s.fog = f; } } const L = [], objs = [];
+  for (const j of cfg.objs || []) { if (!O[j.n]) throw Error('no object ' + j.n); const r = O[j.n](j.o || {}); r.g.position.set(...(j.pos || [0, 0, 0])); r.g.rotation.set(...(j.rot || [0, 0, 0])); r.g.scale.setScalar(j.s ?? 1); s.add(r.g); r.g.updateMatrixWorld(true); r.j = j; objs.push(r); }
+  const c = cfg.cam || {}, cam = new T.PerspectiveCamera(c.fov ?? 32, w * slices / h, .1, 400); cam.position.set(...(c.pos || [0, 4, 20])); cam.lookAt(...(c.look || [0, 4, 0])); s.updateMatrixWorld(true);
+  // cfg.fit = [x0, y0, x1, y1] px: zoom and shift the lens until the hero objects (and their labels) sit inside this free rectangle.
+  const W = w * slices, sh = [0, 0], view = () => { cam.setViewOffset(W, h, sh[0], sh[1], W, h); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); };
+  const box = r => { const b = [1e9, 1e9, -1e9, -1e9], v = V(0, 0, 0), add = m => { v.project(cam); const x = (v.x + 1) / 2 * W, y = (1 - v.y) / 2 * h; b[0] = Math.min(b[0], x - m); b[1] = Math.min(b[1], y - m); b[2] = Math.max(b[2], x + m); b[3] = Math.max(b[3], y + m); };
+    r.g.updateMatrixWorld(true); r.g.traverse(o => { const p = o.isMesh && o.geometry.attributes.position; if (p) for (let i = 0; i < p.count; i += Math.max(1, Math.floor(p.count / 400))) { v.fromBufferAttribute(p, i).applyMatrix4(o.matrixWorld); add(0); } }); if (r.j.labels !== false) for (const [q] of r.L) { v.copy(q).applyMatrix4(r.g.matrixWorld); add(26); } return b; };
+  const hero = objs.filter(r => !r.j.prop); view(); if (cfg.fit && hero.length) { const [x0, y0, x1, y1] = cfg.fit; for (let k = 0; k < 6; k++) { // a prop is decoration and does not steer the framing
+      hero.forEach(r => { if (r.j.slot === undefined) return; const b = box(r), t = r.j.slot * w + (r.j.px ?? w / 2), d = cam.position.z - r.g.position.z; r.g.position.x += (t - (b[0] + b[2]) / 2) * 2 * d * Math.tan(cam.fov * Math.PI / 360) / cam.zoom / h; });
+      const B = hero.map(box), u = [Math.min(...B.map(b => b[0])), Math.min(...B.map(b => b[1])), Math.max(...B.map(b => b[2])), Math.max(...B.map(b => b[3]))], bw = slices > 1 ? Math.max(...B.map(b => b[2] - b[0])) : u[2] - u[0];
+      cam.zoom = Math.min(cfg.zoomMax ?? 1.5, Math.max(cfg.zoomMin ?? .55, cam.zoom * Math.min((x1 - x0) / bw, (y1 - y0) / (u[3] - u[1])))); view(); const C = hero.map(box), c = [Math.min(...C.map(b => b[0])), Math.min(...C.map(b => b[1])), Math.max(...C.map(b => b[2])), Math.max(...C.map(b => b[3]))];
+      if (slices === 1) sh[0] += (c[0] + c[2]) / 2 - (x0 + x1) / 2; sh[1] += (c[1] + c[3]) / 2 - (y0 + y1) / 2; view(); } }
+  for (const r of objs) if (r.j.labels !== false) for (const [p, ...q] of r.L) L.push([r.g.localToWorld(p.clone()), ...q]); for (const [p, ...q] of cfg.labels || []) L.push([V(...p), ...q]); s.updateMatrixWorld(true);
+  window.cur = { s, cam, L, cfg, sh, W, boxes: hero.map(box) }; return true;
+};
+window.slice = i => { const { s, cam, L, cfg, sh, W, boxes } = window.cur, { w, h } = cfg; cam.setViewOffset(W, h, i * w + sh[0], sh[1], w, h); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); R.render(s, cam);
+  return { heroes: boxes.map(b => [b[0] - i * w, b[1], b[2] - i * w, b[3]]).filter(b => b[2] > 0 && b[0] < w), labels: L.map(([p, t, c, z, k]) => { const v = p.clone().project(cam); return { t, c, z, k: k || 0, x: (v.x + 1) / 2 * w, y: (1 - v.y) / 2 * h }; }).filter(l => l.x > -20 && l.x < w + 20) }; };
+window.ready = 1;
+</script></body></html>

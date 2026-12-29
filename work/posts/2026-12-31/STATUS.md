@@ -1,7 +1,7 @@
 # 2026-12-31 · THU · MISTAKES (3 slides) — Thermal Properties of Matter (Plus One)
 SCHEDULED
-- Feed 2026-12-31 20:30 IST: post_6dbacfdd1996774f
-- Story B: post_7f7b26e9dcc45f78 (1 Jan 07:30, recap)
+- Feed 2026-12-31 20:30 IST: post_8dc5bc569777219b
+- Story B: post_55f03b4c332ed3e7 (1 Jan 07:30, recap)
 - Batch run 29 Dec 2026 (Tue, scheduled weekly run).
 - Uploaded via raw.githubusercontent.com (commit f1f5bf5); every Uplika byte size matched the local file. Temp copies removed from repo root.
 - build.py = the shared week build script (builds all 7 days; lives in every day folder; out/ PNGs then JPEG).
@@ -12,3 +12,5 @@ SCHEDULED
 - DIAGRAM (blackbody curves): Planck's law computed in Python for 6000 K and 4000 K on one absolute scale; peaks at 483 nm and 724 nm = 2.898×10⁻³/T ✓; hotter curve higher everywhere and peak shifted left ✓; visible band 400–700 nm shaded; labels clear of curves ✓. Theme: notebook.
 - No corrections to the material were needed.
 - 3D UPDATE (JMK, 29 Dec 2026 11:00 IST: 'കുറച്ചുകൂടെ interactive, diagrams 3D, Three.js'): diagrams rebuilt in Three.js (work/posts/3d/scene.html + render.py), labels projected from the 3D points. Old scheduled post(s) post_5817d34a81e5f969 deleted and replaced at the same times. DIAGRAM re-check — slide 1 hero (3D): red and blue star spheres, no temperatures or labels (question only); Planck graph on slide 2 kept 2D (computed curves). Final JPEGs opened with Read again.
+
+- FULL 3D VERSION (JMK, 29 Dec 2026 12:35 IST): images rebuilt by work/posts/week_2026-12-29_v3/build.py. Feed post_8dc5bc569777219b, Story B post_55f03b4c332ed3e7; old post_6dbacfdd1996774f, post_7f7b26e9dcc45f78 deleted. Upload byte sizes matched. Automatic layout checks ok; every image opened and read. DIAGRAM: red/blue stars (3D); Planck curve computed, stays 2D, peaks 483 nm and 724 nm.

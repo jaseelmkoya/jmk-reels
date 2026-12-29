@@ -1,7 +1,7 @@
 # 2027-01-01 · FRI · REAL LIFE (3 slides) — Tyre pressure after a long drive (Plus One Kinetic Theory)
 SCHEDULED
-- Feed 2027-01-01 20:30 IST: post_9e6c083046bfca4e
-- Story B: post_e380e387742076e8 (2 Jan 07:30, preview)
+- Feed 2027-01-01 20:30 IST: post_f98405921eed99d2
+- Story B: post_1209d91a300596b2 (2 Jan 07:30, preview)
 - Batch run 29 Dec 2026 (Tue, scheduled weekly run).
 - Uploaded via raw.githubusercontent.com (commit f1f5bf5); every Uplika byte size matched the local file. Temp copies removed from repo root.
 - build.py = the shared week build script (builds all 7 days; lives in every day folder; out/ PNGs then JPEG).
@@ -12,3 +12,5 @@ SCHEDULED
 - DIAGRAM (gas boxes): arrow lengths proportional to v_rms (517 vs 534), arrows kept inside the boxes; tyre + thermometer illustration only. Theme: purple.
 - No corrections to the material were needed.
 - 3D UPDATE (JMK, 29 Dec 2026 11:00 IST: 'കുറച്ചുകൂടെ interactive, diagrams 3D, Three.js'): diagrams rebuilt in Three.js (work/posts/3d/scene.html + render.py), labels projected from the 3D points. Old scheduled post(s) post_ef7d5603da50978e, post_0f8b88e2ab98968a deleted and replaced at the same times. DIAGRAM re-check — tyre (3D) illustration only; gas boxes (3D): same seeded molecule layout in both boxes, arrow length ∝ v_rms (1.00 : 1.03), arrows flipped to stay inside the box. Final JPEGs opened with Read again.
+
+- FULL 3D VERSION (JMK, 29 Dec 2026 12:35 IST): images rebuilt by work/posts/week_2026-12-29_v3/build.py. Feed post_f98405921eed99d2, Story B post_1209d91a300596b2; old post_9e6c083046bfca4e, post_e380e387742076e8 deleted. Upload byte sizes matched. Automatic layout checks ok; every image opened and read. DIAGRAM: tyre; gas boxes with same positions, arrow length proportional to v_rms (517, 534 m/s).

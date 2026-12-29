@@ -1,7 +1,7 @@
 # 2026-12-29 · TUE · FORMULA CARD (2 slides) — Thermodynamics (Plus One)
 SCHEDULED
-- Feed 2026-12-29 20:30 IST: post_6265e9ec9b0be048
-- Story B: post_36a5c7166589c479 (30 Dec 07:30, preview)
+- Feed 2026-12-29 20:30 IST: post_23d42db3fecbf766
+- Story B: post_29d7fb05cadad836 (30 Dec 07:30, preview)
 - Batch run 29 Dec 2026 (Tue, scheduled weekly run).
 - Uploaded via raw.githubusercontent.com (commit f1f5bf5); every Uplika byte size matched the local file. Temp copies removed from repo root.
 - build.py = the shared week build script (builds all 7 days; lives in every day folder; out/ PNGs then JPEG).
@@ -12,3 +12,5 @@ SCHEDULED
 - DIAGRAM (heat engine block): hot reservoir T1 on top → Q1 arrow DOWN into engine → W arrow out to the right → Q2 arrow DOWN to cold reservoir T2 (standard NCERT Fig. 11.x schematic). No label on a line ✓. Theme: chalkboard, grid layout.
 - No corrections to the material were needed.
 - 3D UPDATE (JMK, 29 Dec 2026 11:00 IST: 'കുറച്ചുകൂടെ interactive, diagrams 3D, Three.js'): diagrams rebuilt in Three.js (work/posts/3d/scene.html + render.py), labels projected from the 3D points. Old scheduled post(s) post_b44e790b09f50a18 deleted and replaced at the same times. DIAGRAM re-check — heat engine (3D): hot block on top, Q1 arrow down into the engine cylinder, W arrow out to the right, Q2 arrow down to the cold block — same directions as the 2D check. Final JPEGs opened with Read again.
+
+- FULL 3D VERSION (JMK, 29 Dec 2026 12:35 IST): images rebuilt by work/posts/week_2026-12-29_v3/build.py. Feed post_23d42db3fecbf766, Story B post_29d7fb05cadad836; old post_6265e9ec9b0be048, post_36a5c7166589c479 deleted. Upload byte sizes matched. Automatic layout checks ok; every image opened and read. DIAGRAM: engine (3D): Q1 in from hot, Q2 out to cold, W out sideways, arrow of Q1 thickest.

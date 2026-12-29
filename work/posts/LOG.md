@@ -169,3 +169,13 @@ Images + Uplika post ids:
 JMK: "ഇതൊരു കുറച്ചുകൂടെ ഇൻട്രാക്റ്റീവ് ആക്കി തന്നെ… diagrams 3D ആണെങ്കിൽ അടിപൊളി. Three.js ഉപയോഗിച്ചുകൂടെ?"
 Diagrams of all 7 posts rebuilt in Three.js (work/posts/3d/scene.html, render.py): heat engine, Bernoulli glass pipe (A2 = A1/2, v2 = 2v1), red/blue stars, tyre, gas boxes, singing black hole, longitudinal-wave discs, pendulum, spring–mass, Bohr atom. Physics re-checked on each render.
 Deleted and replaced (same times): feed 29 Dec post_b44e790b09f50a18 → post_6265e9ec9b0be048; 30 Dec post_f801288eeb61245c → post_161bef64f32774f9 (story post_491d8b00c3c8e7f9 → post_f375a731a34256f1); 31 Dec post_5817d34a81e5f969 → post_6dbacfdd1996774f; 1 Jan post_ef7d5603da50978e → post_9e6c083046bfca4e (story post_0f8b88e2ab98968a → post_e380e387742076e8); 2 Jan post_bfa57b5d36944891 → post_24fbf762fad75e56 (story post_4e8a16f34bdddb1d → post_fbe97fdc80f8eb6b); 3 Jan post_d84ceb56ca863bc1 → post_234a28abda57c530; 4 Jan post_1dbd39e7fb9ecd7a → post_6e7280a9f6817168. Stories of 29, 31 Dec, 3, 4 Jan unchanged.
+
+## 29 Dec 2026 · 12:35 IST · Weekly image posts, full 3D background version
+JMK: "ഈ ആഴ്ചത്തെ പോസ്റ്റ് മാറ്റി പിടിച്ചോ." All 7 posts + 7 stories rebuilt with the jmk-3d-posts kit (work/posts/week_2026-12-29_v3/build.py). Same topics, captions and times.
+- 2026-12-29: feed post_6265e9ec9b0be048 → post_23d42db3fecbf766; story post_36a5c7166589c479 → post_29d7fb05cadad836
+- 2026-12-30: feed post_161bef64f32774f9 → post_459ed5e87d54b8e0; story post_f375a731a34256f1 → post_82cc38f1cb07d582
+- 2026-12-31: feed post_6dbacfdd1996774f → post_8dc5bc569777219b; story post_7f7b26e9dcc45f78 → post_55f03b4c332ed3e7
+- 2027-01-01: feed post_9e6c083046bfca4e → post_f98405921eed99d2; story post_e380e387742076e8 → post_1209d91a300596b2
+- 2027-01-02: feed post_24fbf762fad75e56 → post_2697df2795e9bff0; story post_fbe97fdc80f8eb6b → post_4764bc2e5e15ce59
+- 2027-01-03: feed post_234a28abda57c530 → post_1eb3230a932c302b; story post_499d93075ef56b80 → post_ce29144311b4e9f4
+- 2027-01-04: feed post_6e7280a9f6817168 → post_2f3e71515c87368f; story post_533265703252eaf4 → post_24ac7d227298d847

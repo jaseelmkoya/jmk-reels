@@ -164,3 +164,8 @@ Images + Uplika post ids:
 - 2027-01-02: post1–3.jpg → post_bfa57b5d36944891; storyB.jpg → post_4e8a16f34bdddb1d (3 Jan 07:30)
 - 2027-01-03: post1.jpg → post_d84ceb56ca863bc1; storyB.jpg → post_499d93075ef56b80 (4 Jan 07:30)
 - 2027-01-04: post1.jpg → post_1dbd39e7fb9ecd7a; storyB.jpg → post_533265703252eaf4 (5 Jan 07:30)
+
+## 29 Dec 2026 · 11:50 IST · Weekly image posts — 3D update
+JMK: "ഇതൊരു കുറച്ചുകൂടെ ഇൻട്രാക്റ്റീവ് ആക്കി തന്നെ… diagrams 3D ആണെങ്കിൽ അടിപൊളി. Three.js ഉപയോഗിച്ചുകൂടെ?"
+Diagrams of all 7 posts rebuilt in Three.js (work/posts/3d/scene.html, render.py): heat engine, Bernoulli glass pipe (A2 = A1/2, v2 = 2v1), red/blue stars, tyre, gas boxes, singing black hole, longitudinal-wave discs, pendulum, spring–mass, Bohr atom. Physics re-checked on each render.
+Deleted and replaced (same times): feed 29 Dec post_b44e790b09f50a18 → post_6265e9ec9b0be048; 30 Dec post_f801288eeb61245c → post_161bef64f32774f9 (story post_491d8b00c3c8e7f9 → post_f375a731a34256f1); 31 Dec post_5817d34a81e5f969 → post_6dbacfdd1996774f; 1 Jan post_ef7d5603da50978e → post_9e6c083046bfca4e (story post_0f8b88e2ab98968a → post_e380e387742076e8); 2 Jan post_bfa57b5d36944891 → post_24fbf762fad75e56 (story post_4e8a16f34bdddb1d → post_fbe97fdc80f8eb6b); 3 Jan post_d84ceb56ca863bc1 → post_234a28abda57c530; 4 Jan post_1dbd39e7fb9ecd7a → post_6e7280a9f6817168. Stories of 29, 31 Dec, 3, 4 Jan unchanged.

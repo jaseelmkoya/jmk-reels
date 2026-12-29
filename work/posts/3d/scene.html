@@ -48,7 +48,7 @@ function pipeGeo(rf,x0,x1,yf,seg=160,rs=48){const pos=[],idx=[];for(let i=0;i<=s
  for(let i=0;i<seg;i++)for(let j=0;j<rs;j++){const a=i*(rs+1)+j,b2=a+rs+1;idx.push(a,b2,a+1,b2,b2+1,a+1)}const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(pos,3));g.setIndex(idx);g.computeVertexNormals();return g}
 const sm=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
 S.pipe=()=>{const s=new T.Scene();lights(s,[3,10,10]);
- const yf=x=>3*sm(-2,2,x),rf=x=>1-.5*sm(-2,2,x);
+ const yf=x=>3*sm(-2,2,x),rf=x=>1-(1-Math.SQRT1_2)*sm(-2,2,x);
  const glass=new T.MeshPhysicalMaterial({color:0xcfefff,roughness:.08,metalness:0,transmission:0,transparent:true,opacity:.28,side:T.DoubleSide,depthWrite:false});
  s.add(new T.Mesh(pipeGeo(rf,-6,6,yf),glass));
  const wat=new T.Mesh(pipeGeo(x=>rf(x)*.93,-6,6,yf),new T.MeshStandardMaterial({color:0x2bb5c9,transparent:true,opacity:.45,roughness:.3,depthWrite:false}));s.add(wat);

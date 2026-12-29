@@ -86,3 +86,81 @@ JMK: academic plan-ലെ ആ മാസത്തെ chapters-ന് ആദ്യ
 - Deleted: post_86fba6f1f5cad833, post_9122263221219815
 - New: work/posts/2026-12-27/post1.jpg → post_fe9121b48a2f4337 (27 Dec 20:30); storyB.jpg → post_2e0ca7d41363d397 (28 Dec 07:30)
 - 22–26 and 28 Dec already follow the December chapters (26 Dec Saturday space fact has no syllabus chapter).
+
+## 29 Dec 2026 · 09:58 IST · Weekly image posts
+
+JMK, ഈ ആഴ്ചത്തെ image posts എല്ലാം schedule ചെയ്തു ✅ (Post 8:30 PM / Story അടുത്ത ദിവസം 7:30 AM)
+
+- **29 Dec Tue** · Formula card (2 slides) · Plus One · Thermodynamics — എല്ലാ formulas
+- **30 Dec Wed** · PYQ carousel (5) · Plus One · Bernoulli's principle — state & prove (March 2019, 2021 · Model 2021–2024 · Say 2015, 2021, 2022 = 9 തവണ)
+- **31 Dec Thu** · Mistakes (3) · Plus One · Thermal Properties — conduction, Wien, Stefan (kelvin), α_v = 3α_l
+- **1 Jan Fri** · Real life (3) · Plus One · Kinetic Theory — long drive കഴിഞ്ഞ് tyre pressure കൂടുന്നത്
+- **2 Jan Sat** · Space fact (3) · Plus One · Waves — Perseus cluster-ലെ 'പാടുന്ന' black hole (B flat, 57 octaves താഴെ)
+- **3 Jan Sun** · This-or-that · Plus One · Oscillations — pendulum-ഓ spring–mass-ഓ derivation
+- **4 Jan Mon** · Quiz · Plus Two · Atoms — H atom n = 2 energy (ഉത്തരം C, −3.4 eV, 5 Jan story-യിൽ)
+
+Material-ൽ തിരുത്തേണ്ട തെറ്റുകൾ ഒന്നും കണ്ടില്ല. ഒരു കാര്യം: 28 Dec (Mon) quiz-ഉം 31 Dec post-ഉം Thermal Properties ആണ്. ഈ ആഴ്ച December chapters-ൽ 4 posts ഉണ്ട്, chapters 3 എണ്ണമേ ഉള്ളൂ.
+
+**Reach:** carousels ആണ് 2 ആഴ്ചയായി മുന്നിൽ (Fluids mistakes 25.7k views/62 shares, isothermal PYQ 20.1k/36). Single images 7–8k ആണ്. അതുകൊണ്ട് ഈ ആഴ്ച formula card-ഉം 2 slides ആക്കി. Post time മാറ്റേണ്ടതില്ല.
+
+YouTube Community tab-ലും ഇടാൻ: ഓരോ ദിവസത്തെയും image + text copy ചെയ്യൂ
+
+**29 Dec:**
+Thermodynamics — എല്ലാ formulas ഒറ്റ നോട്ടത്തിൽ 📌 (Plus One Physics)
+ΔQ = ΔU + ΔW · Isothermal W = μRT ln(V₂/V₁) · Adiabatic PV^γ = constant
+Cp − Cv = R · Heat engine η = 1 − Q₂/Q₁ · Carnot η = 1 − T₂/T₁
+Save ചെയ്തു വെച്ചോ!
+Subscribe ചെയ്യൂ 🔔
+
+**30 Dec:**
+Plus One exam-ൽ 9 തവണ വന്ന ചോദ്യം 🔥 (Plus One Physics · Mechanical Properties of Fluids)
+State and prove Bernoulli's principle — March 2019, 2021 · Model 2021–2024 · Improvement (Say) 2015, 2021, 2022
+W = (P₁ − P₂)ΔV = ΔK + ΔU → P + ½ρv² + ρgh = constant
+Save ചെയ്തു വെച്ചോ!
+Subscribe ചെയ്യൂ 🔔
+
+**31 Dec:**
+Thermal Properties-ൽ students സ്ഥിരം ചെയ്യുന്ന 4 തെറ്റുകൾ ❌ (Plus One Physics · Thermal Properties of Matter)
+✓ Metal തണുത്തതായി തോന്നുന്നത് thermal conductivity കൂടുതലായതിനാൽ ✓ λₘT = constant: നീല നക്ഷത്രം കൂടുതൽ ചൂട്
+✓ H = σAT⁴-ൽ T kelvin-ൽ (300 K → 600 K = 16 മടങ്ങ്) ✓ α_a = 2α_l, α_v = 3α_l
+Save ചെയ്യൂ!
+Subscribe ചെയ്യൂ 🔔
+
+**1 Jan:**
+Long drive കഴിഞ്ഞാൽ tyre pressure കൂടുന്നത് എന്തുകൊണ്ട്? 🚗 (Plus One Physics · Kinetic Theory)
+ചൂട് കൂടുമ്പോൾ molecules-ന്റെ v_rms കൂടുന്നു → ഭിത്തിയിൽ കൂടുതൽ ശക്തിയിൽ ഇടിക്കുന്നു
+P ∝ T: 300 K → 320 K → pressure ≈ 7% കൂടും
+Tip: tyre തണുത്തിരിക്കുമ്പോൾ pressure check ചെയ്യൂ
+Subscribe ചെയ്യൂ 🔔
+
+**2 Jan:**
+Space-ൽ sound ഇല്ല… പക്ഷേ ഒരു black hole 'പാടുന്നു'! 🎵🕳️
+Perseus galaxy cluster-ലെ hot gas-ൽ black hole അയക്കുന്ന pressure waves (NASA Chandra, 2003)
+Note: B flat — middle C-യെക്കാൾ 57 octaves താഴെ · ദൂരം 25 കോടി light years
+Plus One Physics · Waves: sound ഒരു mechanical wave, medium വേണം
+Subscribe ചെയ്യൂ 🔔
+
+**3 Jan:**
+Oscillations-ൽ ഏത് derivation ആണ് നിങ്ങൾക്ക് എളുപ്പം? 🤔 (Plus One Physics)
+A) Simple pendulum — T = 2π√(L/g)
+B) Spring–mass — T = 2π√(m/k)
+Comment ചെയ്യൂ 👇
+Subscribe ചെയ്യൂ 🔔
+
+**4 Jan:**
+Hydrogen atom-ൽ n = 2 orbit-ലെ energy എത്ര? ⚛️ (Plus Two Physics · Atoms)
+Ground state energy −13.6 eV
+A) −27.2 eV  B) −6.8 eV  C) −3.4 eV  D) −1.51 eV
+Comment ചെയ്യൂ 👇
+Subscribe ചെയ്യൂ 🔔
+
+ഏതെങ്കിലും ദിവസത്തെ post മാറ്റണമെങ്കിൽ ആ ദിവസം 8 PM-ന് മുമ്പ് പറയൂ; 'hold <date>' എന്ന് പറഞ്ഞാൽ ആ ദിവസത്തേത് നിർത്താം.
+
+Images + Uplika post ids:
+- 2026-12-29: post1–2.jpg → post_b44e790b09f50a18 (29 Dec 20:30); storyB.jpg → post_36a5c7166589c479 (30 Dec 07:30)
+- 2026-12-30: post1–5.jpg → post_f801288eeb61245c; storyB.jpg → post_491d8b00c3c8e7f9 (31 Dec 07:30)
+- 2026-12-31: post1–3.jpg → post_5817d34a81e5f969; storyB.jpg → post_7f7b26e9dcc45f78 (1 Jan 07:30)
+- 2027-01-01: post1–3.jpg → post_ef7d5603da50978e; storyB.jpg → post_0f8b88e2ab98968a (2 Jan 07:30)
+- 2027-01-02: post1–3.jpg → post_bfa57b5d36944891; storyB.jpg → post_4e8a16f34bdddb1d (3 Jan 07:30)
+- 2027-01-03: post1.jpg → post_d84ceb56ca863bc1; storyB.jpg → post_499d93075ef56b80 (4 Jan 07:30)
+- 2027-01-04: post1.jpg → post_1dbd39e7fb9ecd7a; storyB.jpg → post_533265703252eaf4 (5 Jan 07:30)

@@ -39,7 +39,7 @@ All take `seed`. Colours inside `envOpt` and `o` are numbers (`0x1f7ae0`), excep
 | `lwave` | longitudinal wave with C and R | `y`, `c` |
 | `gas` | molecules in a box | `v` in m/s (arrow length follows it), `n`, `c`, `seed` (same seed = same positions) |
 | `tyre` | wheel on the ground | `hot=1` |
-| `pipe` | Bernoulli pipe, A₂ = A₁/2 and v₂ = 2v₁ | – |
+| `pipe` | Bernoulli pipe, A₂ = A₁/2 and v₂ = 2v₁ | `full=1` adds P₁A₁, P₂A₂, h₁, h₂, B, D for the proof |
 | `engine` | heat engine with Q₁, W, Q₂ | – |
 | `bohr` | orbits with radii 1 : 4 : 9 | `at` orbit of the electron, `to` transition, `a` angle, `y`, `tilt`, `labels=False` |
 | `nucleus` | Z protons (red), N neutrons (blue-grey) | `Z`, `N`, `r`, `y`, `glow` |

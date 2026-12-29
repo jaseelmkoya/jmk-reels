@@ -122,7 +122,7 @@ f"""{TAG_TD}{num(1,2)}
 f"""{TAG_TD}{num(2,2)}
 <h2 style="font-size:58px;margin-top:18px">Heat engine · Refrigerator · <span class="a1">Carnot</span> 📌 <span class="mu" style="font-size:36px">(2/2)</span></h2>
 <div style="display:flex;gap:22px;margin-top:20px;align-items:center">
-<div style="flex:none">{engine_svg(420)}</div>
+<div style="flex:none"><img src="../3d/engine.png" style="width:430px;display:block;"></div>
 <div style="display:flex;flex-direction:column;gap:14px;flex:1">
 <div class="fc"><div class="l">Heat engine</div><div class="f" style="font-size:34px">W = Q<sub>1</sub> − Q<sub>2</sub><br>η = W/Q<sub>1</sub> = 1 − Q<sub>2</sub>/Q<sub>1</sub></div></div>
 <div class="fc"><div class="l">Refrigerator · COP</div><div class="f">α = Q<sub>2</sub>/W</div></div>
@@ -176,7 +176,7 @@ f"""{TAG_FL}{num(1,5)}
 f"""{TAG_FL}{num(2,5)}
 <div class="pill">PYQ · Plus One Model Exam 2024</div>
 <div class="card" style="font:42px Comic;line-height:1.4;margin-top:18px"><span class="a1">Statement:</span> As we move along a streamline, the sum of the pressure (P), the kinetic energy per unit volume (ρv²/2) and the potential energy per unit volume (ρgh) remains a constant.</div>
-<div style="align-self:center;margin-top:14px">{pipe_svg(900)}</div>
+<div style="align-self:center;margin-top:14px"><img src="../3d/pipe.png" style="width:940px;display:block;"></div>
 <div class="sub" style="text-align:center;margin-top:0;font-size:34px">Incompressible, non-viscous fluid · streamline flow</div>""",
 f"""{TAG_FL}{num(3,5)}
 <div class="mid"><h2 style="margin-top:0">Proof — <span class="a1">steps</span> ✍️ <span class="mu" style="font-size:36px">(1/2)</span></h2>
@@ -239,7 +239,8 @@ THU = [
 f"""{TAG_TH}{num(1,3)}
 <div class="mid"><h1 style="font-size:84px;margin-top:0">Thermal Properties-ൽ students സ്ഥിരം ചെയ്യുന്ന <span class="a1">4 തെറ്റുകൾ</span></h1>
 <div class="sub" style="font-size:44px;margin-top:30px">Conduction · Wien's law · Stefan's law · Thermal expansion</div>
-<div style="display:flex;justify-content:center;gap:60px;margin-top:60px;font:120px Comic"><span style="color:#d62c5b">✗</span><span style="color:#d06a00">→</span><span style="color:#1aa35a">✓</span></div></div>
+<div style="align-self:center;margin-top:34px;border-radius:30px;overflow:hidden;background:#0b1030;box-shadow:0 10px 30px rgba(0,0,0,.25)"><img src="../3d/stars.png" style="width:900px;display:block;"></div>
+<div class="sub" style="text-align:center;font-size:36px;margin-top:10px;color:#3b4566">ഏത് നക്ഷത്രത്തിനാണ് കൂടുതൽ ചൂട്? 🤔</div></div>
 <div class="sub" style="text-align:right;font-size:44px;color:#1f6fd1">ശരി അറിയാൻ swipe ചെയ്യൂ 👉</div>""",
 None,  # slide 2 filled in jobs() (needs planck svg)
 f"""{TAG_TH}{num(3,3)}<div class="mid">
@@ -300,7 +301,7 @@ TAG_KT = tag('PLUS ONE PHYSICS · KINETIC THEORY')
 FRI = [
 f"""{TAG_KT}{num(1,3)}
 <h1 style="font-size:70px;margin-top:30px">Long drive കഴിഞ്ഞാൽ <span class="a1">tyre pressure</span> കൂടുന്നത് എന്തുകൊണ്ട്? 🚗</h1>
-<div style="align-self:center;margin-top:30px">{tyre_svg(560)}</div>
+<div style="align-self:center;margin-top:30px"><img src="../3d/tyre.png" style="width:760px;display:block;"></div>
 <div class="sub" style="margin-top:auto;text-align:right;font-size:46px;color:#ffd23f;margin-bottom:10px">ഉത്തരം അറിയാൻ swipe ചെയ്യൂ 👉</div>""",
 None,  # slide 2 in jobs()
 f"""{TAG_KT}{num(3,3)}
@@ -313,7 +314,9 @@ f"""{TAG_KT}{num(3,3)}
 def fri_slide2(v1, v2):
     return f"""{TAG_KT}{num(2,3)}
 <h2 style="font-size:56px;margin-top:20px">കാരണം: ചൂട് കൂടുമ്പോൾ <span class="a1">molecules</span> വേഗം കൂടുന്നു</h2>
-<div style="display:flex;justify-content:space-between;margin-top:18px">{gasbox_svg("27 °C (300 K)", v1, "#7ff0e0", 3, 440)}{gasbox_svg("47 °C (320 K)", v2, "#ff7ab6", 3, 440)}</div>
+<div style="display:flex;justify-content:space-between;margin-top:14px;text-align:center">
+<div><img src="../3d/gas_cold.png" style="width:450px;display:block;"><div style="font:36px Comic;color:#7ff0e0">27 °C (300 K)</div><div style="font:30px Comic;color:#e6dcff">v<sub>rms</sub> ≈ {v1} m/s</div></div>
+<div><img src="../3d/gas_hot.png" style="width:450px;display:block;"><div style="font:36px Comic;color:#ff7ab6">47 °C (320 K)</div><div style="font:30px Comic;color:#e6dcff">v<sub>rms</sub> ≈ {v2} m/s</div></div></div>
 <div class="card" style="font-family:Comic,AnekS;font-size:38px;line-height:1.5;margin-top:10px">Average KE per molecule = <span class="a1">(3/2)k<sub>B</sub>T</span> → v<sub>rms</sub> = √(3RT/M) കൂടുന്നു<br>Molecules tyre-ന്റെ ഭിത്തിയിൽ <span class="a2">കൂടുതൽ ശക്തിയിലും കൂടുതൽ തവണയും</span> ഇടിക്കുന്നു</div>
 <div class="eq" style="font-size:48px;margin-top:16px">P = ⅓ n m v<sub>rms</sub>² &nbsp;→ &nbsp;P കൂടുന്നു</div>"""
 
@@ -352,11 +355,11 @@ def sat_slides():
     return [
 f"""{TAG_SP}{num(1,3)}
 <h1 style="font-size:68px;margin-top:26px">Space-ൽ sound ഇല്ല… പക്ഷേ ഒരു <span class="a1">black hole</span> 'പാടുന്നു'! 🎵</h1>
-<div style="align-self:center;margin-top:10px">{singing_bh_svg(600)}</div>
+<div style="align-self:center;margin-top:0"><img src="../3d/bh.png" style="width:880px;display:block;"></div>
 <div class="sub" style="text-align:center;font-size:32px;margin-top:0">Illustration · swipe ചെയ്യൂ 👉</div>""",
 f"""{TAG_SP}{num(2,3)}
 <h2 style="font-size:56px;margin-top:22px">Sound ഒരു <span class="a1">mechanical wave</span> ആണ് — medium വേണം</h2>
-<div style="align-self:center;margin-top:16px">{lw}</div>
+<div style="align-self:center;margin-top:16px"><img src="../3d/lwave.png" style="width:940px;display:block;"></div>
 <div class="sub" style="text-align:center;font-size:30px;margin-top:0">Longitudinal wave · C = compression · R = rarefaction</div>
 <div class="card" style="font-family:Comic,AnekS;font-size:38px;line-height:1.5;margin-top:22px">Space ഏകദേശം <span class="a2">vacuum</span> → sound സഞ്ചരിക്കില്ല.<br>പക്ഷേ <span class="a1">Perseus galaxy cluster</span>-ൽ നിറയെ hot gas ഉണ്ട്. അതിന്റെ നടുവിലെ black hole അയക്കുന്ന <span class="a1">pressure waves</span> ആ gas-ൽ ripples ഉണ്ടാക്കുന്നു.</div>
 <div class="sub" style="text-align:center;font-size:30px">NASA Chandra X-ray Observatory · 2003</div>""",
@@ -413,8 +416,8 @@ def sun_post():
     return f"""{TAG_OS}
 <h1 style="font-size:64px;margin-top:22px">ഏത് <span class="a1">derivation</span> ആണ് നിങ്ങൾക്ക് എളുപ്പം? 🤔</h1>
 <div class="split">
-<div class="half" style="background:#e3f0ff"><b style="color:#1565c0">A</b>{pend}<div class="n">Simple pendulum</div><div class="f">T = 2π√(L/g)</div></div>
-<div class="half" style="background:#ffe3ee"><b style="color:#c2185b">B</b>{spring_svg(400)}<div class="n">Spring–mass</div><div class="f">T = 2π√(m/k)</div></div>
+<div class="half" style="background:#e3f0ff"><b style="color:#1565c0">A</b><img src="../3d/pend.png" style="width:400px;display:block;"><div class="n">Simple pendulum</div><div class="f">T = 2π√(L/g)</div></div>
+<div class="half" style="background:#ffe3ee"><b style="color:#c2185b">B</b><img src="../3d/spring.png" style="width:420px;display:block;"><div class="n">Spring–mass</div><div class="f">T = 2π√(m/k)</div></div>
 </div>
 <div class="sub" style="text-align:center;font-size:42px;margin-top:22px;color:#2a1a05">Comment ചെയ്യൂ 👇 <span class="a1">A</span> or <span class="a2">B</span></div>"""
 
@@ -435,7 +438,7 @@ Q_CSS = """.opts{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:
 TAG_AT = tag('PLUS TWO PHYSICS · ATOMS')
 MON = f"""{TAG_AT}
 <h1 style="font-size:64px;margin-top:22px">Hydrogen atom: ground state energy <span class="a1">−13.6 eV</span>. n = 2 orbit-ലെ energy എത്ര? ⚛️</h1>
-<div style="align-self:center;margin-top:6px">{bohr_svg(400)}</div>
+<div style="align-self:center;margin-top:0"><img src="../3d/bohr.png" style="width:640px;display:block;"></div>
 <div class="opts"><div class="opt"><b>A</b>−27.2 eV</div><div class="opt"><b>B</b>−6.8 eV</div><div class="opt"><b>C</b>−3.4 eV</div><div class="opt"><b>D</b>−1.51 eV</div></div>
 <div class="sub" style="text-align:center;font-size:38px;margin-top:20px;line-height:1.35">Comment ചെയ്യൂ 👇<br>ഉത്തരം നാളെ രാവിലെ <span class="a1">story</span>-യിൽ</div>"""
 
@@ -477,7 +480,7 @@ def jobs():
               'Thermodynamics-ലെ എല്ലാ <span class="a1">formulas</span> — 2 slides, profile-ൽ ഉണ്ട് 📌'), 1920, TUE_CSS, ""))
     J.append((d(DAYS[1]), "storyB", "teal", f"""{TAG_FL}
 <h1 style="font-size:68px;margin-top:30px">ഇന്നലത്തെ PYQ — <span class="a1">recap</span> ✅</h1>
-<div style="align-self:center;margin-top:20px">{pipe_svg(900)}</div>
+<div style="align-self:center;margin-top:20px"><img src="../3d/pipe.png" style="width:940px;display:block;"></div>
 <div class="card" style="font:40px Comic;line-height:1.55">W = (P<sub>1</sub> − P<sub>2</sub>)ΔV<br>W = ΔK + ΔU (work–energy theorem)</div>
 <div class="eq" style="font-size:52px">P + ½ρv² + ρgh = constant</div>
 <div class="sub" style="text-align:center;font-size:34px">Plus One March 2019, 2021 · Model 2021–2024 · Say 2015, 2021, 2022</div>""", 1920, "", DECOR_TEAL))

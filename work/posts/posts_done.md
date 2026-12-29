@@ -25,3 +25,10 @@
 - 2026-12-26 Sat · Space fact · Sagittarius A*: 4 million suns, 26,000+ ly, event horizon inside Mercury's orbit, EHT image 12 May 2022
 - 2026-12-27 Sun · This-or-that · Plus Two December chapters: Wave Optics vs Dual Nature; story = must-study topics per chapter (replaced the all-chapters version per JMK's academic-plan rule)
 - 2026-12-28 Mon · Quiz · Water minimum volume at 4 °C — anomalous expansion (Plus One Improvement (Say) 2023, Thermal Properties)
+- 2026-12-29 Tue · Formula card · Thermodynamics: first law, isothermal/adiabatic/isochoric/isobaric/cyclic, Mayer, heat engine, COP, Carnot, second law (Plus One Ch11; 2 slides)
+- 2026-12-30 Wed · PYQ carousel · State and prove Bernoulli's principle (Plus One March 2019, 2021, Model 2021–2024, Say 2015, 2021, 2022 — 9 exams; Fluids)
+- 2026-12-31 Thu · Mistakes · Thermal Properties: metal feels cold (conductivity), Wien blue vs red star, Stefan T in kelvin (16×), α_a = 2α_l, α_v = 3α_l (Plus One Ch10)
+- 2027-01-01 Fri · Real life · Tyre pressure rises after a long drive — v_rms 517→534 m/s, P ∝ T ≈ 7% (Plus One Ch12 Kinetic Theory)
+- 2027-01-02 Sat · Space fact · Perseus cluster black hole "sings" B flat, 57 octaves below middle C; sound needs a medium (Plus One Ch14 Waves; Chandra 2003)
+- 2027-01-03 Sun · This-or-that · Simple pendulum vs spring–mass derivation (Plus One Ch13 Oscillations); story = derivation steps
+- 2027-01-04 Mon · Quiz · Hydrogen E2 = −3.4 eV (Plus Two Ch12 Atoms; concept question, no PYQ label)

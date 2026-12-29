@@ -1,0 +1,5 @@
+Thermodynamics — എല്ലാ formulas ഒറ്റ നോട്ടത്തിൽ 📌 (Plus One Physics)
+ΔQ = ΔU + ΔW · Isothermal W = μRT ln(V₂/V₁) · Adiabatic PV^γ = constant
+Cp − Cv = R · Heat engine η = 1 − Q₂/Q₁ · Carnot η = 1 − T₂/T₁
+Save ചെയ്തു വെച്ചോ!
+Subscribe ചെയ്യൂ 🔔

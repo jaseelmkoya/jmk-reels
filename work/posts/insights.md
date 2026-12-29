@@ -41,3 +41,18 @@
 ## Review 2026-12-21 (Mon) — weekly batch run
 - Uplika workspace "jmk.space insta" (connected 17 Dec) lists only the 21 Dec quiz + story, both still scheduled; no posts published 7–20 Dec through Uplika → no new reach numbers this week (older posts sit in the old workspace connection).
 - Last known pattern (6 Dec review): shares drive reach; PYQ derivation carousels and formula cards win; space/real-life lowest shares. No format change this week; Tue formula card + Wed PYQ carousel kept.
+
+## Review 2026-12-29 (Tue) — feed posts 21–28 Dec (workspace "jmk.space insta", numbers as of 29 Dec morning; Uplika gives no saves)
+| Date | Day | Format | Slides | Views | Likes | Comments | Shares |
+|---|---|---|---|---|---|---|---|
+| 21 Dec | Mon | Quiz (photoelectric, P2) | 1 | 8213 | 13 | 0 | 0 |
+| 22 Dec | Tue | Formula card (Wave Optics) | 1 | 6915 | 20 | 0 | 17 |
+| 23 Dec | Wed | PYQ carousel (isothermal work, P1) | 5 | 20101 | 73 | 0 | 36 |
+| 24 Dec | Thu | Mistakes (Fluids) | 3 | 25670 | 84 | 0 | 62 |
+| 25 Dec | Fri | Real life (steam burns) | 3 | 12668 | 21 | 0 | 3 |
+| 26 Dec | Sat | Space fact (Sgr A*) | 2 | 12258 | 25 | 0 | 7 |
+| 27 Dec | Sun | This-or-that (Wave Optics vs Dual Nature) | 1 | 7149 | 23 | 2 | 0 |
+| 28 Dec | Mon | Quiz (water 4 °C, P1 Say 2023) | 1 | 7229 | 27 | 6 | 3 |
+- Study carousels win again: Mistakes 25.7k / 62 shares and PYQ carousel 20.1k / 36 shares, after the banked-road PYQ carousel topped the 6 Dec review → 2+ weeks pattern: exam-study CAROUSELS beat single images. Single-image posts (quiz, formula card, opinion) 6.9k–8.2k.
+- Action this week: keep Wed PYQ + Thu Mistakes as full carousels; make the Tue formula card a 2-slide carousel and Fri/Sat 3 slides. Quizzes still get the comments (6 on 28 Dec).
+- Time suggestion only (not changed): all feed posts at 20:30 are fine; no time-based signal in this data.
